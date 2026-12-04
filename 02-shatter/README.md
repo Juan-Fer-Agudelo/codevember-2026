@@ -2,7 +2,7 @@
 
 <img src="../videos/02-shatter.gif" alt="Shatter" width="384">
 
-[Try it live](https://juancolorado-create.github.io/codevember/02-shatter/)
+[Try it live](https://juan-fer-agudelo.github.io/codevember/02-shatter/)
 
 The sky is a sheet of glass. Break it, and the pieces fall onto a frozen lake where deer wander between them.
 

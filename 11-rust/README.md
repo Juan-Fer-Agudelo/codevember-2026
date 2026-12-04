@@ -2,7 +2,7 @@
 
 <img src="../videos/11-rust.gif" alt="Rust" width="384">
 
-[Try it live](https://juancolorado-create.github.io/codevember/11-rust/)
+[Try it live](https://juan-fer-agudelo.github.io/codevember/11-rust/)
 
 A rusted fence post, scanned and drawn as Gaussian splats by three.js's own WebGPU splat renderer.
 

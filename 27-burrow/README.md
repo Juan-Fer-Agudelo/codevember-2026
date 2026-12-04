@@ -2,7 +2,7 @@
 
 <img src="../videos/27-burrow.gif" alt="Burrow" width="384">
 
-[Try it live](https://juancolorado-create.github.io/codevember/27-burrow/)
+[Try it live](https://juan-fer-agudelo.github.io/codevember/27-burrow/)
 
 A granite cliff in a forest clearing at midday. Walk up and dig in with a pick, light your way with torches, and break into what the rock has hidden.
 

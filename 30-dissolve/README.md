@@ -2,7 +2,7 @@
 
 <img src="../videos/30-dissolve.gif" alt="Dissolve" width="384">
 
-[Try it live](https://juancolorado-create.github.io/codevember/30-dissolve/)
+[Try it live](https://juan-fer-agudelo.github.io/codevember/30-dissolve/)
 
 The last day is the Codevember calendar itself, the one every day was opened from, and it comes apart from inside. Burn it to embers (the default), bring it down day by day in glossy cubes, or turn it to dust; each ends in a thank-you.
 

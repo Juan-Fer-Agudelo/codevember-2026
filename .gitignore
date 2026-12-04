@@ -154,7 +154,7 @@ next-env.d.ts
 # Written by scripts/notices.mjs at build time
 public/THIRD_PARTY_NOTICES.txt
 
-# Background music is paid for and licensed to juancolorado-create.github.io only. Never commit it here.
+# Background music is paid for and licensed to juan-fer-agudelo.github.io only. Never commit it here.
 # Written to match any capitalisation, because git only ignores case on some machines.
 *.[mM][pP]3
 *.[wW][aA][vV]

@@ -1,6 +1,6 @@
 // Where Juan Fernando is, and where every day lives: the one place the follow links and shares take their addresses from.
 export { REPO } from "./github";
-export const SITE = "https://juancolorado-create.github.io";
+export const SITE = "https://juan-fer-agudelo.github.io";
 export const X_HANDLE = "juanfagudelo";
 export const X_URL = `https://x.com/${X_HANDLE}`;
 export const LINKEDIN_URL = "https://www.linkedin.com/in/juanfernandoagudelocolorado/";

@@ -2,7 +2,7 @@
 
 <img src="../videos/03-melt.gif" alt="Melt" width="384">
 
-[Try it live](https://juancolorado-create.github.io/codevember/03-melt/)
+[Try it live](https://juan-fer-agudelo.github.io/codevember/03-melt/)
 
 Liquid metal swelling and dripping from a ring into a mirrored pool. Pull the drops around and watch them merge and splash.
 

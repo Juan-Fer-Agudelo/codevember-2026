@@ -2,7 +2,7 @@
 
 <img src="../videos/01-fold.gif" alt="Fold" width="384">
 
-[Try it live](https://juancolorado-create.github.io/codevember/01-fold/)
+[Try it live](https://juan-fer-agudelo.github.io/codevember/01-fold/)
 
 A strip of countryside printed on a paper map, with a river and a flock of sheep. Fold it along its creases and the land folds with it.
 

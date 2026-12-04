@@ -2,7 +2,7 @@
 
 <img src="../videos/28-hive.gif" alt="Hive" width="384">
 
-[Try it live](https://juancolorado-create.github.io/codevember/28-hive/)
+[Try it live](https://juan-fer-agudelo.github.io/codevember/28-hive/)
 
 A frame of capped honey in the late sun, bees crawling all over it. Drag the hot knife across the comb and watch the honey pour.
 

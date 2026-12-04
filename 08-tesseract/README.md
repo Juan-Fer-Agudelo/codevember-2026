@@ -2,7 +2,7 @@
 
 <img src="../videos/08-tesseract.gif" alt="Tesseract" width="384">
 
-[Try it live](https://juancolorado-create.github.io/codevember/08-tesseract/)
+[Try it live](https://juan-fer-agudelo.github.io/codevember/08-tesseract/)
 
 A tesseract, the four-dimensional cube, turning itself inside out as it passes through our three dimensions.
 
