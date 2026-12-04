@@ -3,7 +3,7 @@ The seated body under the cloth is from Blender Studio's Human Base Meshes (CC0)
 Everything else (the statues' marble, glass and obsidian, the floor, the sky and its out-of-focus lights) is shaded in code.
 
 Used by the development-only takes (not the one that goes out): CC0 textures from Poly Haven (https://polyhaven.com). No credit is required, but it is due.
-Low Tide Rocks, by Dimitrios Savva
-Coast Sand Rocks 02, by Rob Tuytel
+Low Tide Rocks
+Coast Sand Rocks 02
 
-The background music is "Sahara Sunset" by djovan and "Drill Beat" by echoes_of_lumen, both under the Pixabay Content License; see CREDITS.md. Not in the open-source repo: a recorded sound effect (ElevenLabs), glass-tap.mp3, a tiny soft glassy tap played as you press to click or drag.
+The background music is "Sahara Sunset" and "Drill Beat", both under the Pixabay Content License; see CREDITS.md. Not in the open-source repo: a recorded sound effect (ElevenLabs), glass-tap.mp3, a tiny soft glassy tap played as you press to click or drag.

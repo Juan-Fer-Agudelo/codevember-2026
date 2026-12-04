@@ -1,5 +1,5 @@
 head.glb, head-relief.jpg
-  "Infinite, 3D Head Scan" by Lee Perry-Smith (Infinite-Realities, www.ir-ltd.net), based on a work at
+  "Infinite, 3D Head Scan" Perry-Smith (Infinite-Realities, www.ir-ltd.net), based on a work at
   www.triplegangers.com. Licensed under Creative Commons Attribution 3.0 Unported
   (https://creativecommons.org/licenses/by/3.0/). From the three.js examples (examples/models/gltf/LeePerrySmith/).
   Changes: the hidden inner parts (mouth, eye sockets, the cap under the shoulders) removed from the mesh

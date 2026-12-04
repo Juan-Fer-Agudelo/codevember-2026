@@ -1,14 +1,14 @@
 All CC0, from Poly Haven (https://polyhaven.com). No credit is required, but it is due.
-Dirty Concrete, by Rob Tuytel (the hall's walls)
-Concrete Pavement, by Charlotte Baglioni (the hall's floor)
+Dirty Concrete (the hall's walls)
+Concrete Pavement (the hall's floor)
 Oak Veneer 05 (the gallery's floor)
-Red Brick 03, by Rob Tuytel (the night atrium's walls)
-Granite Tile, by Charlotte Baglioni (the night atrium's floor)
-Coast Sand Rocks 02, by Rob Tuytel (the courtyard's sandstone)
-Sand 01, by Rob Tuytel (the courtyard's floor)
+Red Brick 03 (the night atrium's walls)
+Granite Tile (the night atrium's floor)
+Coast Sand Rocks 02 (the courtyard's sandstone)
+Sand 01 (the courtyard's floor)
 Bark Brown 02 (the trees' bark), copied from the Tension day
 From ambientCG (https://ambientcg.com, CC0): Moss003 (the moss on the floors, ledges and wall feet), copied from the Moss day
 
-Sound effects in sfx/: cinematic-whoosh.mp3 from "Air whoosh" by pyranostudios, and portal-hum.mp3 from "Generator (loop)" by YCbCr pitched down; both OpenGameArt, CC0.
+Sound effects in sfx/: cinematic-whoosh.mp3 from "Air whoosh", and portal-hum.mp3 from "Generator (loop)" pitched down; both OpenGameArt, CC0.
 Licensed to juan-fer-agudelo.github.io only. Never copied to the open-source repo (scripts/sync-repo.mjs leaves out all audio);
 there the day falls back to its synthesised sounds.

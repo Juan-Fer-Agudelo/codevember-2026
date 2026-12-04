@@ -31,21 +31,21 @@ From [Poly Haven](https://polyhaven.com):
 
 | Asset | By |
 | --- | --- |
-| [Cliff Side](https://polyhaven.com/a/cliff_side) | James Ray Cock, Jenelle van Heerden, Dario Barresi |
-| [Rock Face 03](https://polyhaven.com/a/rock_face_03) | Dario Barresi, Rico Cilliers |
-| [Mossy Rock](https://polyhaven.com/a/mossy_rock) | Rob Tuytel |
-| [Fern 02](https://polyhaven.com/a/fern_02) | Rob Tuytel, Rico Cilliers |
-| [Weed Plant 02](https://polyhaven.com/a/weed_plant_02) | Rob Tuytel, Rico Cilliers |
-| [Shrub Sorrel 01](https://polyhaven.com/a/shrub_sorrel_01) | Rico Cilliers |
-| [Shrub 03](https://polyhaven.com/a/shrub_03) | Rico Cilliers |
-| [Rock Moss Set 01](https://polyhaven.com/a/rock_moss_set_01) | Kless Gyzen |
-| [Bark Brown 02](https://polyhaven.com/a/bark_brown_02), on the twigs in Tension and Cocoon and the trees in Spore | Rob Tuytel |
-| [Dry Decay Leaves](https://polyhaven.com/a/dry_decay_leaves), the forest floor in Spore | Amal Kumar |
-| [Forest Leaves 02](https://polyhaven.com/a/forest_leaves_02) | Rob Tuytel |
-| [Jolcham Oak Bark 01](https://polyhaven.com/a/jolcham_oak_bark_01) | Charlotte Baglioni |
-| [Dead Tree Trunk](https://polyhaven.com/a/dead_tree_trunk) | Rob Tuytel |
-| [Dead Tree Trunk 02](https://polyhaven.com/a/dead_tree_trunk_02) | Jenelle van Heerden, Rico Cilliers |
-| [Dry Branches Medium 01](https://polyhaven.com/a/dry_branches_medium_01) | Rico Cilliers |
+| [Cliff Side](https://polyhaven.com/a/cliff_side) | [Poly Haven](https://polyhaven.com) |
+| [Rock Face 03](https://polyhaven.com/a/rock_face_03) | [Poly Haven](https://polyhaven.com) |
+| [Mossy Rock](https://polyhaven.com/a/mossy_rock) | [Poly Haven](https://polyhaven.com) |
+| [Fern 02](https://polyhaven.com/a/fern_02) | [Poly Haven](https://polyhaven.com) |
+| [Weed Plant 02](https://polyhaven.com/a/weed_plant_02) | [Poly Haven](https://polyhaven.com) |
+| [Shrub Sorrel 01](https://polyhaven.com/a/shrub_sorrel_01) | [Poly Haven](https://polyhaven.com) |
+| [Shrub 03](https://polyhaven.com/a/shrub_03) | [Poly Haven](https://polyhaven.com) |
+| [Rock Moss Set 01](https://polyhaven.com/a/rock_moss_set_01) | [Poly Haven](https://polyhaven.com) |
+| [Bark Brown 02](https://polyhaven.com/a/bark_brown_02), on the twigs in Tension and Cocoon and the trees in Spore | [Poly Haven](https://polyhaven.com) |
+| [Dry Decay Leaves](https://polyhaven.com/a/dry_decay_leaves), the forest floor in Spore | [Poly Haven](https://polyhaven.com) |
+| [Forest Leaves 02](https://polyhaven.com/a/forest_leaves_02) | [Poly Haven](https://polyhaven.com) |
+| [Jolcham Oak Bark 01](https://polyhaven.com/a/jolcham_oak_bark_01) | [Poly Haven](https://polyhaven.com) |
+| [Dead Tree Trunk](https://polyhaven.com/a/dead_tree_trunk) | [Poly Haven](https://polyhaven.com) |
+| [Dead Tree Trunk 02](https://polyhaven.com/a/dead_tree_trunk_02) | [Poly Haven](https://polyhaven.com) |
+| [Dry Branches Medium 01](https://polyhaven.com/a/dry_branches_medium_01) | [Poly Haven](https://polyhaven.com) |
 
 From [ambientCG](https://ambientcg.com): [Moss 003](https://ambientcg.com/view?id=Moss003).
 
@@ -120,11 +120,11 @@ The rocks and sand under the water in Hollow are scans from [Poly Haven](https:/
 
 | Asset | By |
 | --- | --- |
-| [Rock Moss Set 02](https://polyhaven.com/a/rock_moss_set_02) | Kless Gyzen |
-| [Rock 09](https://polyhaven.com/a/rock_09) | Jenelle van Heerden |
-| [Namaqualand Boulder 03](https://polyhaven.com/a/namaqualand_boulder_03) | Jenelle van Heerden, Dario Barresi |
-| [Sand 01](https://polyhaven.com/a/sand_01) | Rob Tuytel |
-| [Gravelly Sand](https://polyhaven.com/a/gravelly_sand) | Dario Barresi |
+| [Rock Moss Set 02](https://polyhaven.com/a/rock_moss_set_02) | [Poly Haven](https://polyhaven.com) |
+| [Rock 09](https://polyhaven.com/a/rock_09) | [Poly Haven](https://polyhaven.com) |
+| [Namaqualand Boulder 03](https://polyhaven.com/a/namaqualand_boulder_03) | [Poly Haven](https://polyhaven.com) |
+| [Sand 01](https://polyhaven.com/a/sand_01) | [Poly Haven](https://polyhaven.com) |
+| [Gravelly Sand](https://polyhaven.com/a/gravelly_sand) | [Poly Haven](https://polyhaven.com) |
 
 The fish is the [Barramundi Fish](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/BarramundiFish) by Microsoft, also CC0, from the Khronos glTF Sample Assets.
 
@@ -134,9 +134,9 @@ The rocks, reef and sand on the floor of Kelp are scans from [Poly Haven](https:
 
 | Asset | By |
 | --- | --- |
-| [Rock 07](https://polyhaven.com/a/rock_07) | Jenelle van Heerden |
-| [Coast Sand Rocks 02](https://polyhaven.com/a/coast_sand_rocks_02) | Rob Tuytel |
-| [Low Tide Rocks](https://polyhaven.com/a/low_tide_rocks) | Dimitrios Savva |
+| [Rock 07](https://polyhaven.com/a/rock_07) | [Poly Haven](https://polyhaven.com) |
+| [Coast Sand Rocks 02](https://polyhaven.com/a/coast_sand_rocks_02) | [Poly Haven](https://polyhaven.com) |
+| [Low Tide Rocks](https://polyhaven.com/a/low_tide_rocks) | [Poly Haven](https://polyhaven.com) |
 
 ## Pendulum
 
@@ -144,7 +144,7 @@ The worn concrete under the studio floor's paint in Pendulum is a scan from [Pol
 
 | Asset | By |
 | --- | --- |
-| [Concrete Floor Worn 001](https://polyhaven.com/a/concrete_floor_worn_001) | Dimitrios Savva and Rico Cilliers |
+| [Concrete Floor Worn 001](https://polyhaven.com/a/concrete_floor_worn_001) | [Poly Haven](https://polyhaven.com) |
 
 ## Meshy
 
@@ -156,10 +156,10 @@ The rooms round Bolt's plasma globe are HDRIs from [Poly Haven](https://polyhave
 
 | Asset | By |
 | --- | --- |
-| [Warm Bar](https://polyhaven.com/a/warm_bar) | Greg Zaal (photography), Jarod Guest (processing) |
-| [Christmas Photo Studio 01](https://polyhaven.com/a/christmas_photo_studio_01) | Sergej Majboroda |
-| [Studio Small 03](https://polyhaven.com/a/studio_small_03) | Greg Zaal |
-| [Dresden Station (Night)](https://polyhaven.com/a/dresden_station_night) | Greg Zaal |
+| [Warm Bar](https://polyhaven.com/a/warm_bar) | [Poly Haven](https://polyhaven.com) |
+| [Christmas Photo Studio 01](https://polyhaven.com/a/christmas_photo_studio_01) | [Poly Haven](https://polyhaven.com) |
+| [Studio Small 03](https://polyhaven.com/a/studio_small_03) | [Poly Haven](https://polyhaven.com) |
+| [Dresden Station (Night)](https://polyhaven.com/a/dresden_station_night) | [Poly Haven](https://polyhaven.com) |
 
 IRL Hands runs Google's [MediaPipe Hand Landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker) on the visitor's own device (Apache-2.0); its model and WebAssembly files are in `public/assets/21-bolt/mediapipe/`.
 
@@ -198,8 +198,8 @@ The veiled figure is reconstructed from a photograph, and its depth read by a mo
 | Veiled abstract figure (the photograph `public/assets/25-veil/figure-*` is rebuilt from) | [StockCake](https://stockcake.com) | Free to use |
 | [MoGe-3 ViT-G](https://github.com/microsoft/MoGe) (the depth and normals of that photograph) | Microsoft | MIT |
 | [Human Base Meshes](https://studio.blender.org/projects/human-base-meshes/) (the seated body under the cloth) | Blender Studio | CC0 |
-| [Low Tide Rocks](https://polyhaven.com/a/low_tide_rocks) (`public/assets/25-veil/low_tide_rocks_*`, development-only takes) | Dimitrios Savva, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Coast Sand Rocks 02](https://polyhaven.com/a/coast_sand_rocks_02) (`public/assets/25-veil/coast_sand_rocks_02_*`, development-only takes) | Rob Tuytel, [Poly Haven](https://polyhaven.com) | CC0 |
+| [Low Tide Rocks](https://polyhaven.com/a/low_tide_rocks) (`public/assets/25-veil/low_tide_rocks_*`, development-only takes) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Coast Sand Rocks 02](https://polyhaven.com/a/coast_sand_rocks_02) (`public/assets/25-veil/coast_sand_rocks_02_*`, development-only takes) | [Poly Haven](https://polyhaven.com) | CC0 |
 
 ## Anamorph
 
@@ -207,24 +207,24 @@ The street, its trees and cars, the six paintings and everything in them (water,
 
 | Asset | By | License |
 | --- | --- | --- |
-| [Concrete Pavement](https://polyhaven.com/a/concrete_pavement) (`public/assets/26-anamorph/concrete_pavement_*`) | Charlotte Baglioni, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Dirty Concrete](https://polyhaven.com/a/dirty_concrete) (`public/assets/26-anamorph/dirty_concrete_*`) | Rob Tuytel, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Cracked Concrete](https://polyhaven.com/a/cracked_concrete) (`public/assets/26-anamorph/cracked_concrete_*`) | Dimitrios Savva, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Granular Concrete](https://polyhaven.com/a/granular_concrete) (`public/assets/26-anamorph/granular_concrete_*`) | Dario Barresi and Michael Jenkins, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Asphalt 02](https://polyhaven.com/a/asphalt_02) (`public/assets/26-anamorph/asphalt_02_*`) | Rob Tuytel, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Red Brick 03](https://polyhaven.com/a/red_brick_03) (`public/assets/26-anamorph/red_brick_03_*`) | Rob Tuytel, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Granite Tile](https://polyhaven.com/a/granite_tile) (`public/assets/26-anamorph/granite_tile_*`) | Charlotte Baglioni, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Bark Platanus](https://polyhaven.com/a/bark_platanus) (`public/assets/26-anamorph/bark_platanus_*`) | Dimitrios Savva, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Blue Floor Tiles 01](https://polyhaven.com/a/blue_floor_tiles_01) (`public/assets/26-anamorph/blue_floor_tiles_01_*`) | Rob Tuytel, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Fire Hydrant](https://polyhaven.com/a/fire_hydrant) (`public/assets/26-anamorph/fire_hydrant/`) | Gonçalo Felício, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Wooden Ladder](https://polyhaven.com/a/wooden_ladder) (`public/assets/26-anamorph/wooden_ladder/`) | Miroslav Turura, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Street Lamp 01](https://polyhaven.com/a/street_lamp_01) (`public/assets/26-anamorph/street_lamp_01/`) | Josh Dean, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Dark Rock 02](https://polyhaven.com/a/dark_rock_02) (`public/assets/26-anamorph/lava/dark_rock_02_*`) | Amal Kumar, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Coral Ground 02](https://polyhaven.com/a/coral_ground_02) (`public/assets/26-anamorph/ocean/coral_ground_02_*`) | Rob Tuytel, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Aerial Beach 01](https://polyhaven.com/a/aerial_beach_01) (`public/assets/26-anamorph/ocean/aerial_beach_01_*`) | Rob Tuytel, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Rock Face 03](https://polyhaven.com/a/rock_face_03) (`public/assets/26-anamorph/crystal/rock_face_03_*`) | Dario Barresi and Rico Cilliers, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Long White Tiles](https://polyhaven.com/a/long_white_tiles) (`public/assets/26-anamorph/subway/long_white_tiles_*`) | Jenelle van Heerden and Sergej Majboroda, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Tarred Gravel](https://polyhaven.com/a/tarred_gravel) (`public/assets/26-anamorph/subway/tarred_gravel_*`) | Dimitrios Savva, [Poly Haven](https://polyhaven.com) | CC0 |
+| [Concrete Pavement](https://polyhaven.com/a/concrete_pavement) (`public/assets/26-anamorph/concrete_pavement_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Dirty Concrete](https://polyhaven.com/a/dirty_concrete) (`public/assets/26-anamorph/dirty_concrete_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Cracked Concrete](https://polyhaven.com/a/cracked_concrete) (`public/assets/26-anamorph/cracked_concrete_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Granular Concrete](https://polyhaven.com/a/granular_concrete) (`public/assets/26-anamorph/granular_concrete_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Asphalt 02](https://polyhaven.com/a/asphalt_02) (`public/assets/26-anamorph/asphalt_02_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Red Brick 03](https://polyhaven.com/a/red_brick_03) (`public/assets/26-anamorph/red_brick_03_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Granite Tile](https://polyhaven.com/a/granite_tile) (`public/assets/26-anamorph/granite_tile_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Bark Platanus](https://polyhaven.com/a/bark_platanus) (`public/assets/26-anamorph/bark_platanus_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Blue Floor Tiles 01](https://polyhaven.com/a/blue_floor_tiles_01) (`public/assets/26-anamorph/blue_floor_tiles_01_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Fire Hydrant](https://polyhaven.com/a/fire_hydrant) (`public/assets/26-anamorph/fire_hydrant/`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Wooden Ladder](https://polyhaven.com/a/wooden_ladder) (`public/assets/26-anamorph/wooden_ladder/`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Street Lamp 01](https://polyhaven.com/a/street_lamp_01) (`public/assets/26-anamorph/street_lamp_01/`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Dark Rock 02](https://polyhaven.com/a/dark_rock_02) (`public/assets/26-anamorph/lava/dark_rock_02_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Coral Ground 02](https://polyhaven.com/a/coral_ground_02) (`public/assets/26-anamorph/ocean/coral_ground_02_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Aerial Beach 01](https://polyhaven.com/a/aerial_beach_01) (`public/assets/26-anamorph/ocean/aerial_beach_01_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Rock Face 03](https://polyhaven.com/a/rock_face_03) (`public/assets/26-anamorph/crystal/rock_face_03_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Long White Tiles](https://polyhaven.com/a/long_white_tiles) (`public/assets/26-anamorph/subway/long_white_tiles_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Tarred Gravel](https://polyhaven.com/a/tarred_gravel) (`public/assets/26-anamorph/subway/tarred_gravel_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
 
 ## Burrow
 
@@ -232,18 +232,18 @@ The cliff's rock, the tunnels, caverns, finds, torches, ladders, grass and trees
 
 | Asset | By | License |
 | --- | --- | --- |
-| [Rock Face 03](https://polyhaven.com/a/rock_face_03) (`public/assets/27-burrow/rock_face_03_*`) | Dario Barresi and Rico Cilliers, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Rock Face](https://polyhaven.com/a/rock_face) (`public/assets/27-burrow/rock_face_*`) | Greg Zaal and Dario Barresi, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Cliff Side](https://polyhaven.com/a/cliff_side) (`public/assets/27-burrow/cliff_side_*`) | James Ray Cock, Jenelle van Heerden and Dario Barresi, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Rock Moss Set 02](https://polyhaven.com/a/rock_moss_set_02) (`public/assets/27-burrow/rock_moss_set_02/`) | Kless Gyzen, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Bark Brown 02](https://polyhaven.com/a/bark_brown_02) (`public/assets/27-burrow/bark_brown_02_*`) | Rob Tuytel, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Pine Bark](https://polyhaven.com/a/pine_bark) (`public/assets/27-burrow/pine_bark_*`) | Dimitrios Savva, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Dry Decay Leaves](https://polyhaven.com/a/dry_decay_leaves) (`public/assets/27-burrow/dry_decay_leaves_*`) | Amal Kumar, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Forest Leaves 02](https://polyhaven.com/a/forest_leaves_02) (`public/assets/27-burrow/forest_leaves_02_*`) | Rob Tuytel, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Dead Tree Trunk](https://polyhaven.com/a/dead_tree_trunk) (`public/assets/27-burrow/dead_tree_trunk/`) | Rob Tuytel, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Dead Tree Trunk 02](https://polyhaven.com/a/dead_tree_trunk_02) (`public/assets/27-burrow/dead_tree_trunk_02/`) | Jenelle van Heerden and Rico Cilliers, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Shrub 03](https://polyhaven.com/a/shrub_03) (`public/assets/27-burrow/shrub_03/`) | Rico Cilliers, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Hatchet](https://polyhaven.com/a/hatchet) (`public/assets/27-burrow/hatchet/`) | James Ray Cock and Ulan Cabanilla, [Poly Haven](https://polyhaven.com) | CC0 |
+| [Rock Face 03](https://polyhaven.com/a/rock_face_03) (`public/assets/27-burrow/rock_face_03_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Rock Face](https://polyhaven.com/a/rock_face) (`public/assets/27-burrow/rock_face_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Cliff Side](https://polyhaven.com/a/cliff_side) (`public/assets/27-burrow/cliff_side_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Rock Moss Set 02](https://polyhaven.com/a/rock_moss_set_02) (`public/assets/27-burrow/rock_moss_set_02/`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Bark Brown 02](https://polyhaven.com/a/bark_brown_02) (`public/assets/27-burrow/bark_brown_02_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Pine Bark](https://polyhaven.com/a/pine_bark) (`public/assets/27-burrow/pine_bark_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Dry Decay Leaves](https://polyhaven.com/a/dry_decay_leaves) (`public/assets/27-burrow/dry_decay_leaves_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Forest Leaves 02](https://polyhaven.com/a/forest_leaves_02) (`public/assets/27-burrow/forest_leaves_02_*`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Dead Tree Trunk](https://polyhaven.com/a/dead_tree_trunk) (`public/assets/27-burrow/dead_tree_trunk/`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Dead Tree Trunk 02](https://polyhaven.com/a/dead_tree_trunk_02) (`public/assets/27-burrow/dead_tree_trunk_02/`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Shrub 03](https://polyhaven.com/a/shrub_03) (`public/assets/27-burrow/shrub_03/`) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Hatchet](https://polyhaven.com/a/hatchet) (`public/assets/27-burrow/hatchet/`) | [Poly Haven](https://polyhaven.com) | CC0 |
 | [Moss 003](https://ambientcg.com/view?id=Moss003) (`public/assets/27-burrow/moss_*`) | [ambientCG](https://ambientcg.com) | CC0 |
 
 ## Hive
@@ -261,13 +261,13 @@ The rooms' shapes, the plants, pipes, puddles, portals and their edges are made 
 
 | Asset | By | License |
 | --- | --- | --- |
-| [Dirty Concrete](https://polyhaven.com/a/dirty_concrete) (`public/assets/29-portal/dirty_concrete_*`, the hall's walls) | Rob Tuytel, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Concrete Pavement](https://polyhaven.com/a/concrete_pavement) (`public/assets/29-portal/concrete_pavement_*`, the hall's floor) | Charlotte Baglioni, [Poly Haven](https://polyhaven.com) | CC0 |
+| [Dirty Concrete](https://polyhaven.com/a/dirty_concrete) (`public/assets/29-portal/dirty_concrete_*`, the hall's walls) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Concrete Pavement](https://polyhaven.com/a/concrete_pavement) (`public/assets/29-portal/concrete_pavement_*`, the hall's floor) | [Poly Haven](https://polyhaven.com) | CC0 |
 | [Oak Veneer 05](https://polyhaven.com/a/oak_veneer_05) (`public/assets/29-portal/oak_veneer_05_*`, the gallery's floor) | [Poly Haven](https://polyhaven.com) | CC0 |
-| [Red Brick 03](https://polyhaven.com/a/red_brick_03) (`public/assets/29-portal/red_brick_03_*`, the night atrium's walls) | Rob Tuytel, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Granite Tile](https://polyhaven.com/a/granite_tile) (`public/assets/29-portal/granite_tile_*`, the night atrium's floor) | Charlotte Baglioni, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Coast Sand Rocks 02](https://polyhaven.com/a/coast_sand_rocks_02) (`public/assets/29-portal/coast_sand_rocks_02_*`, the courtyard's stone) | Rob Tuytel, [Poly Haven](https://polyhaven.com) | CC0 |
-| [Sand 01](https://polyhaven.com/a/sand_01) (`public/assets/29-portal/sand_*`, the courtyard's joints) | Rob Tuytel, [Poly Haven](https://polyhaven.com) | CC0 |
+| [Red Brick 03](https://polyhaven.com/a/red_brick_03) (`public/assets/29-portal/red_brick_03_*`, the night atrium's walls) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Granite Tile](https://polyhaven.com/a/granite_tile) (`public/assets/29-portal/granite_tile_*`, the night atrium's floor) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Coast Sand Rocks 02](https://polyhaven.com/a/coast_sand_rocks_02) (`public/assets/29-portal/coast_sand_rocks_02_*`, the courtyard's stone) | [Poly Haven](https://polyhaven.com) | CC0 |
+| [Sand 01](https://polyhaven.com/a/sand_01) (`public/assets/29-portal/sand_*`, the courtyard's joints) | [Poly Haven](https://polyhaven.com) | CC0 |
 | [Bark Brown 02](https://polyhaven.com/a/bark_brown_02) (`public/assets/29-portal/bark_brown_02_*`, the trees' bark) | [Poly Haven](https://polyhaven.com) | CC0 |
 | [Moss 003](https://ambientcg.com/view?id=Moss003) (`public/assets/29-portal/moss_diff_1k.jpg`) | [ambientCG](https://ambientcg.com) | CC0 |
 
@@ -277,57 +277,57 @@ The background music is free to use and sits in `public/codevember/music/`. Pixa
 
 | Day | Track | By | License |
 | --- | --- | --- | --- |
-| 01 Fold | [Discover (Emotional Piano and Orchestra)](https://pixabay.com/users/jeremusic70-25199461/) | Jeremusic70 | Pixabay Content License |
-| 02 Shatter | [Bollywood Punjabi Music - Bhangra Beat](https://pixabay.com/music/india-bollywood-punjabi-music-bhangra-beat-319889/) | Aar_Music | Pixabay Content License |
-| 03 Melt | [Moon Unit](https://freemusicarchive.org/music/holiznacc0/public-domain-lofi) | HoliznaCC0 | CC0 |
-| 04 Tangle | [Inspiring Cinematic Music](https://pixabay.com/music/search/inspiring%20cinematic/) | Tunetank | Pixabay Content License |
-| 05 Moss | [Orchestral Music](https://pixabay.com/users/apalonbeats-54803662/) | APALONBeats | Pixabay Content License |
-| 06 Orrery | [Crystal Cave (song18)](https://opengameart.org/content/crystal-cave-song18) | cynicmusic | CC0 |
-| 07 Hollow | [Inspirational Music](https://pixabay.com/music/search/cinematic%20inspirational/) | NastelBom | Pixabay Content License |
-| 08 Tesseract | [Cinematic Space Drone](https://pixabay.com/music/ambient-cinematic-space-drone-10623/) | Good_B_Music | Pixabay Content License |
-| 09 Membrane | [Angelic Sky (Healing Relaxation Music)](https://pixabay.com/music/search/angelic%20sky/) | harumachimusic | Pixabay Content License |
-| 10 Caustic | [Inspirational](https://pixabay.com/music/search/inspirational/) | kulakovka | Pixabay Content License |
-| 11 Rust | [Calm Currents](https://freemusicarchive.org/music/holiznacc0/public-domain-lofi) | HoliznaCC0 | CC0 |
-| 12 Feather | [Rise Again](https://pixabay.com/music/main-title-rise-again-no-copyright-music-165314/) | Jeremusic70 | Pixabay Content License |
-| 13 Labyrinth | [Ancient Power Of Serpents](https://opengameart.org/content/cc0-cinematic-music) | from OpenGameArt's CC0 cinematic collection | CC0 |
+| 01 Fold | [Discover (Emotional Piano and Orchestra)](https://pixabay.com/users/jeremusic70-25199461/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
+| 02 Shatter | [Bollywood Punjabi Music - Bhangra Beat](https://pixabay.com/music/india-bollywood-punjabi-music-bhangra-beat-319889/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
+| 03 Melt | [Moon Unit](https://freemusicarchive.org/music/holiznacc0/public-domain-lofi) | [Free Music Archive](https://freemusicarchive.org) | CC0 |
+| 04 Tangle | [Inspiring Cinematic Music](https://pixabay.com/music/search/inspiring%20cinematic/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
+| 05 Moss | [Orchestral Music](https://pixabay.com/users/apalonbeats-54803662/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
+| 06 Orrery | [Crystal Cave (song18)](https://opengameart.org/content/crystal-cave-song18) | [OpenGameArt](https://opengameart.org) | CC0 |
+| 07 Hollow | [Inspirational Music](https://pixabay.com/music/search/cinematic%20inspirational/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
+| 08 Tesseract | [Cinematic Space Drone](https://pixabay.com/music/ambient-cinematic-space-drone-10623/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
+| 09 Membrane | [Angelic Sky (Healing Relaxation Music)](https://pixabay.com/music/search/angelic%20sky/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
+| 10 Caustic | [Inspirational](https://pixabay.com/music/search/inspirational/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
+| 11 Rust | [Calm Currents](https://freemusicarchive.org/music/holiznacc0/public-domain-lofi) | [Free Music Archive](https://freemusicarchive.org) | CC0 |
+| 12 Feather | [Rise Again](https://pixabay.com/music/main-title-rise-again-no-copyright-music-165314/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
+| 13 Labyrinth | [Ancient Power Of Serpents](https://opengameart.org/content/cc0-cinematic-music) | [OpenGameArt](https://opengameart.org) | CC0 |
 | 14 Tension | [Investigations](https://incompetech.com/music/royalty-free/music.html) | Kevin MacLeod (incompetech.com) | CC BY 4.0 |
-| 15 Mirage | [Spaghetti Western](https://opengameart.org/content/spaghetti-western) | Spring Spring | CC0 |
-| 16 Spore | [Fantasy Choir 1](https://opengameart.org/content/fantasy-choir-3-orchestral-pieces) | César da Rocha | CC0 |
-| 17 Kelp | [Aquaria](https://opengameart.org/content/aquaria) | cynicmusic | CC0 |
-| 18 Pendulum | [Unexplored (short ver.)](https://opengameart.org/content/cc0-cinematic-music) | from OpenGameArt's CC0 cinematic collection | CC0 |
+| 15 Mirage | [Spaghetti Western](https://opengameart.org/content/spaghetti-western) | [OpenGameArt](https://opengameart.org) | CC0 |
+| 16 Spore | [Fantasy Choir 1](https://opengameart.org/content/fantasy-choir-3-orchestral-pieces) | [OpenGameArt](https://opengameart.org) | CC0 |
+| 17 Kelp | [Aquaria](https://opengameart.org/content/aquaria) | [OpenGameArt](https://opengameart.org) | CC0 |
+| 18 Pendulum | [Unexplored (short ver.)](https://opengameart.org/content/cc0-cinematic-music) | [OpenGameArt](https://opengameart.org) | CC0 |
 | 19 Erosion | [Half Mystery](https://incompetech.com/music/royalty-free/music.html) | Kevin MacLeod (incompetech.com) | CC BY 4.0 |
-| 20 Cocoon | [Light Happy Fun Ukulele](https://pixabay.com/music/upbeat-light-happy-fun-ukulele-21915/) | Musictown | Pixabay Content License |
-| 21 Bolt | [Melodic Type Beat (Trap Type Beat)](https://pixabay.com/users/apalonbeats-54803662/) | APALONBeats | Pixabay Content License |
-| 22 Echo | [Documentary Sad](https://pixabay.com/music/solo-piano-documentary-sad-254541/) | leberch | Pixabay Content License |
-| 23 Magma | [Ashtrays and Echoes](https://pixabay.com/music/search/trip%20hop/) | kaazoom | Pixabay Content License |
-| 24 Nest | [Good Morning Music](https://pixabay.com/music/search/good%20morning%20music/) | andriih | Pixabay Content License |
-| 25 Veil | [Sahara Sunset (Oriental Relax Ambiance)](https://pixabay.com/music/search/oud%20relaxing/) | djovan | Pixabay Content License |
-| 25 Veil | [Drill Beat](https://pixabay.com/music/search/drill%20beat/) | echoes_of_lumen | Pixabay Content License |
-| 26 Anamorph | [Free Sad Drill Beat](https://pixabay.com/music/search/dark%20drill%20beat/) | AEXBEATS | Pixabay Content License |
-| 27 Burrow | [Chest of Adventure](https://opengameart.org/content/chest-of-adventure) | Eldritch Grim | CC0 |
-| 28 Hive | [Meadow Thoughts](https://opengameart.org/content/meadow-thoughts) | Écrivain | CC0 |
-| 28 Hive | [Experimenting with Greek instrument samples](https://opengameart.org/content/experimenting-with-greek-instrument-samples) | Spring Spring | CC0 |
-| 29 Portal | [Life in corrupted binary](https://opengameart.org/content/life-corrupted-binary) | HaelDB | CC0 |
+| 20 Cocoon | [Light Happy Fun Ukulele](https://pixabay.com/music/upbeat-light-happy-fun-ukulele-21915/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
+| 21 Bolt | [Melodic Type Beat (Trap Type Beat)](https://pixabay.com/users/apalonbeats-54803662/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
+| 22 Echo | [Documentary Sad](https://pixabay.com/music/solo-piano-documentary-sad-254541/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
+| 23 Magma | [Ashtrays and Echoes](https://pixabay.com/music/search/trip%20hop/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
+| 24 Nest | [Good Morning Music](https://pixabay.com/music/search/good%20morning%20music/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
+| 25 Veil | [Sahara Sunset (Oriental Relax Ambiance)](https://pixabay.com/music/search/oud%20relaxing/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
+| 25 Veil | [Drill Beat](https://pixabay.com/music/search/drill%20beat/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
+| 26 Anamorph | [Free Sad Drill Beat](https://pixabay.com/music/search/dark%20drill%20beat/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
+| 27 Burrow | [Chest of Adventure](https://opengameart.org/content/chest-of-adventure) | [OpenGameArt](https://opengameart.org) | CC0 |
+| 28 Hive | [Meadow Thoughts](https://opengameart.org/content/meadow-thoughts) | [OpenGameArt](https://opengameart.org) | CC0 |
+| 28 Hive | [Experimenting with Greek instrument samples](https://opengameart.org/content/experimenting-with-greek-instrument-samples) | [OpenGameArt](https://opengameart.org) | CC0 |
+| 29 Portal | [Life in corrupted binary](https://opengameart.org/content/life-corrupted-binary) | [OpenGameArt](https://opengameart.org) | CC0 |
 
 "Investigations" and "Half Mystery" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
 
 ## Sound effects
 
-All CC0, from [OpenGameArt](https://opengameart.org), shaped (trimmed, sped up, pitched, looped or mixed) to fit each day. No credit is required; here it is anyway.
+All CC0, from [OpenGameArt](https://opengameart.org), shaped (trimmed, sped up, pitched, looped or mixed) by Juan Fernando Agudelo Colorado to fit each day.
 
-| Day | File | Made from | By |
-| --- | --- | --- | --- |
-| 13 Labyrinth | world-change.mp3 | [rumble fx](https://opengameart.org/content/rumble-fx) | cinameng |
-| 20 Cocoon | flutter.mp3 | [Large Wings Flap](https://opengameart.org/content/large-wings-flap) | AntumDeluge |
-| 20 Cocoon | scurry.mp3 | [20 Rustles of dry leaves](https://opengameart.org/content/20-rustles-dry-leaves) | qubodup |
-| 21 Bolt | touch-buzz.mp3 | [Electric Buzz](https://opengameart.org/content/electric-buzz) | themightyglider |
-| 23 Magma | bite.mp3 | [Apple Bite](https://opengameart.org/content/apple-bite) | AntumDeluge |
-| 24 Nest | chatter.mp3 | [Bones rattle](https://opengameart.org/content/bones-rattle) | congusbongus |
-| 25 Veil | glass-tap.mp3 | [Menu select tick](https://opengameart.org/content/menu-select-tick) | mikeask |
-| 26 Anamorph | chalk.mp3 | [drawing with chalk](https://opengameart.org/content/drawing-with-chalk) | sinny |
-| 26 Anamorph | eraser.mp3 | [Fabric Rustling](https://opengameart.org/content/fabric-rustling) | Iochi Glaucus |
-| 26 Anamorph | city-street.mp3 | [High traffic road sounds](https://opengameart.org/content/high-traffic-road-sounds) | IgnasD |
-| 26 Anamorph | city-busy.mp3 | [High traffic road sounds](https://opengameart.org/content/high-traffic-road-sounds) and [Crowd Shouting/Speaking Ambience](https://opengameart.org/content/crowd-shoutingspeaking-ambience) | IgnasD, StarNinjas |
-| 27 Burrow | dig.mp3 | [Shovel Sound](https://opengameart.org/content/shovel-sound) | themightyglider |
-| 29 Portal | sfx/cinematic-whoosh.mp3 | [Air whoosh](https://opengameart.org/content/air-whoosh) | pyranostudios |
-| 29 Portal | sfx/portal-hum.mp3 | [Generator (loop)](https://opengameart.org/content/generator-loop) | YCbCr |
+| Day | File | Made from |
+| --- | --- |
+| 13 Labyrinth | world-change.mp3 | [rumble fx](https://opengameart.org/content/rumble-fx) |
+| 20 Cocoon | flutter.mp3 | [Large Wings Flap](https://opengameart.org/content/large-wings-flap) |
+| 20 Cocoon | scurry.mp3 | [20 Rustles of dry leaves](https://opengameart.org/content/20-rustles-dry-leaves) |
+| 21 Bolt | touch-buzz.mp3 | [Electric Buzz](https://opengameart.org/content/electric-buzz) |
+| 23 Magma | bite.mp3 | [Apple Bite](https://opengameart.org/content/apple-bite) |
+| 24 Nest | chatter.mp3 | [Bones rattle](https://opengameart.org/content/bones-rattle) |
+| 25 Veil | glass-tap.mp3 | [Menu select tick](https://opengameart.org/content/menu-select-tick) |
+| 26 Anamorph | chalk.mp3 | [drawing with chalk](https://opengameart.org/content/drawing-with-chalk) |
+| 26 Anamorph | eraser.mp3 | [Fabric Rustling](https://opengameart.org/content/fabric-rustling) |
+| 26 Anamorph | city-street.mp3 | [High traffic road sounds](https://opengameart.org/content/high-traffic-road-sounds) |
+| 26 Anamorph | city-busy.mp3 | [High traffic road sounds](https://opengameart.org/content/high-traffic-road-sounds) and [Crowd Shouting/Speaking Ambience](https://opengameart.org/content/crowd-shoutingspeaking-ambience) |
+| 27 Burrow | dig.mp3 | [Shovel Sound](https://opengameart.org/content/shovel-sound) |
+| 29 Portal | sfx/cinematic-whoosh.mp3 | [Air whoosh](https://opengameart.org/content/air-whoosh) |
+| 29 Portal | sfx/portal-hum.mp3 | [Generator (loop)](https://opengameart.org/content/generator-loop) |
