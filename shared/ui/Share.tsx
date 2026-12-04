@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { dayHref, type CodevemberDay } from "../days";
 import { track } from "../engine/track";
-import { LINKEDIN_URL, LinkedInIcon, REPO, SITE, X_HANDLE, XIcon } from "./social";
+import { LINKEDIN_URL, LinkedInIcon, REPO, SITE, XIcon } from "./social";
 
 // Share the day: a post on X or LinkedIn already written, with the day's address, Juan Fernando to follow and the code; or just
 // the link. A day with something to boast of (coins found, say) sets it with shareResult.set(), and the post leads with it.
@@ -30,7 +30,7 @@ const useResult = () =>
 function posts(day: CodevemberDay, said: string | null) {
   const url = `${SITE}${dayHref(day)}`;
   const opening = said ?? `Just played with ${day.word}`;
-  const x = `${opening}, a 3D experience by @${X_HANDLE} for #Codevember, day ${day.day} of 30. Follow for a new one every day. It's open source: ${REPO}`;
+  const x = `${opening}, a 3D experience by Juan Fernando Agudelo Colorado for #Codevember, day ${day.day} of 30. Follow for a new one every day. It's open source: ${REPO}`;
   const linkedin = `${opening}, a 3D experience Juan Fernando Agudelo Colorado built for #Codevember, day ${day.day} of 30.\n\nTry it in your browser: ${url}\n\nA new one every day; follow Juan Fernando for more: ${LINKEDIN_URL}\nIt's open source: ${REPO}`;
   return {
     url,

@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { days, daySlug } from "@/shared/days";
 import { sound, useSoundOn } from "@/shared/engine/sound";
 import { GithubIcon, REPO } from "@/shared/ui/github";
-import { LINKEDIN_URL, LinkedInIcon, X_URL, XIcon } from "@/shared/ui/social";
+import { LINKEDIN_URL, LinkedInIcon } from "@/shared/ui/social";
 import { PortalTip } from "../HubHud";
 import { FIRST, PICKS } from "@/30-dissolve/finale";
 import { finaleActions, requestView, setActionsElement, setFinale, useFinale, useHubState } from "../hub/state";
@@ -74,10 +74,6 @@ export function SpaceHud() {
       {/* In place, the scene draws these as solid buttons on the page; here they stay, out of sight, for keyboards and screen readers. */}
       <div className={`cv-hub-actions ${view === "2d" ? "cv-hub-actions-page" : ""} ${follow ? "cv-hub-actions-solid" : ""}`} ref={setActionsElement}>
         <nav className="cv-space-social" aria-label="Juan Fernando elsewhere">
-          <a className="cv-mark" href={X_URL} target="_blank" rel="noreferrer">
-            X
-            <XIcon size={13} />
-          </a>
           <a className="cv-mark" href={REPO} target="_blank" rel="noreferrer">
             Github
             <GithubIcon size={14} />

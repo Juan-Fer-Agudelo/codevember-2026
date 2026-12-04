@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { days, daySlug, promptDayFor } from "@/shared/days";
 import { GithubIcon, REPO } from "@/shared/ui/github";
-import { LINKEDIN_URL, LinkedInIcon, X_URL, XIcon } from "@/shared/ui/social";
+import { LINKEDIN_URL, LinkedInIcon } from "@/shared/ui/social";
 import { requestView } from "./hub/state";
 import { setPrefaceUp, usePreface } from "./preface";
 import { returnState } from "./returning";
@@ -118,9 +118,6 @@ export function HubPage({ hubPosters }: { hubPosters: string[] }) {
           </header>
           <div className="cv-pre-actions" ref={actions}>
             <div className="cv-pre-buttons">
-              <a className="cv-pre-round" href={X_URL} target="_blank" rel="noreferrer" aria-label="X">
-                <XIcon size={18} />
-              </a>
               <a className="cv-pre-round" href={REPO} target="_blank" rel="noreferrer" aria-label="Github">
                 <GithubIcon size={20} />
               </a>

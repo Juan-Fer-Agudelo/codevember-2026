@@ -12,7 +12,7 @@ import { resetPrompt, usePromptDone } from "../engine/prompt";
 import { GithubIcon, REPO } from "./github";
 import { FollowCard } from "./Follow";
 import { ShareButton } from "./Share";
-import { LINKEDIN_URL, LinkedInIcon, X_URL, XIcon } from "./social";
+import { LINKEDIN_URL, LinkedInIcon } from "./social";
 import { track } from "../engine/track";
 import { sound, useSoundOn } from "../engine/sound";
 import { SETTLE, TextMotion, fade, inTurn, rise, riseBig } from "./motion";
@@ -590,9 +590,6 @@ export function Hud({ day, hint, hintControls, prompt, notes, overview, Overlay,
         <div className="cv-bar-actions">
         <a className="cv-pill cv-round" href={REPO} target="_blank" rel="noreferrer" aria-label="The code on GitHub" onClick={() => track("bar-github")}>
           <GithubIcon />
-        </a>
-        <a className="cv-pill cv-round" href={X_URL} target="_blank" rel="noreferrer" aria-label="Juan Fernando on X" onClick={() => track("bar-x")}>
-          <XIcon />
         </a>
         <a className="cv-pill cv-round" href={LINKEDIN_URL} target="_blank" rel="noreferrer" aria-label="Juan Fernando on LinkedIn" onClick={() => track("bar-linkedin")}>
           <LinkedInIcon />

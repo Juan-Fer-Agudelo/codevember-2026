@@ -27,7 +27,7 @@ const body = localFont({
 export const metadata: Metadata = {
   title: "Codevember 2026",
   description: "One word, one real-time 3D experience, every day of November 2026.",
-  authors: [{ name: "Juan Fernando Agudelo Colorado", url: "https://juan-fer-agudelo.github.io" }],
+  authors: [{ name: "Juan Fernando Agudelo Colorado", url: "https://github.com/Juan-Fer-Agudelo" }],
   creator: "Juan Fernando Agudelo Colorado"
 };
 

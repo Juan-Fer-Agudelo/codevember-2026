@@ -5,7 +5,8 @@ import { useEffect, useSyncExternalStore } from "react";
 import { promptDayFor } from "../days";
 import { sound } from "../engine/sound";
 import { track } from "../engine/track";
-import { LINKEDIN_URL, LinkedInIcon, X_URL, XIcon } from "./social";
+import { GithubIcon } from "./github";
+import { GITHUB_URL, LINKEDIN_URL, LinkedInIcon } from "./social";
 
 // A small toast offering to follow Juan Fernando, once a visit, when someone has properly played: when a day's own moment has come
 // (the day calls followPrompt.earn() there; trying three different settings counts on every day), but never before
@@ -154,8 +155,8 @@ export function FollowCard({ dayNumber }: { dayNumber: number }) {
             <strong>Follow Juan Fernando for more</strong>
             <span>A new 3D experience every day{left > 0 ? `, ${left} to go` : ""}.</span>
           </p>
-          <a className="cv-follow-link" href={X_URL} target="_blank" rel="noreferrer" aria-label="Follow Juan Fernando on X" onClick={() => track("follow-card-x")}>
-            <XIcon size={15} />
+          <a className="cv-follow-link" href={GITHUB_URL} target="_blank" rel="noreferrer" aria-label="Follow Juan Fernando on GitHub" onClick={() => track("follow-card-github")}>
+            <GithubIcon size={15} />
           </a>
           <a className="cv-follow-link" href={LINKEDIN_URL} target="_blank" rel="noreferrer" aria-label="Follow Juan Fernando on LinkedIn" onClick={() => track("follow-card-linkedin")}>
             <LinkedInIcon size={15} />
