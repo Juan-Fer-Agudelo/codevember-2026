@@ -270,3 +270,21 @@ The rooms' shapes, the plants, pipes, puddles, portals and their edges are made 
 | [Sand 01](https://polyhaven.com/a/sand_01) (`public/assets/29-portal/sand_*`, the courtyard's joints) | Rob Tuytel, [Poly Haven](https://polyhaven.com) | CC0 |
 | [Bark Brown 02](https://polyhaven.com/a/bark_brown_02) (`public/assets/29-portal/bark_brown_02_*`, the trees' bark) | [Poly Haven](https://polyhaven.com) | CC0 |
 | [Moss 003](https://ambientcg.com/view?id=Moss003) (`public/assets/29-portal/moss_diff_1k.jpg`) | [ambientCG](https://ambientcg.com) | CC0 |
+
+## Music
+
+The background music is free to use and sits in `public/codevember/music/`. Kevin MacLeod's tracks are under Creative Commons Attribution 4.0 and are credited here as the license asks; the rest are CC0.
+
+| Day | Track | By | License |
+| --- | --- | --- | --- |
+| 06 Orrery | [Crystal Cave (song18)](https://opengameart.org/content/crystal-cave-song18) | cynicmusic | CC0 |
+| 13 Labyrinth | [Ancient Power Of Serpents](https://opengameart.org/content/cc0-cinematic-music) | from OpenGameArt's CC0 cinematic collection | CC0 |
+| 14 Tension | [Investigations](https://incompetech.com/music/royalty-free/music.html) | Kevin MacLeod (incompetech.com) | CC BY 4.0 |
+| 15 Mirage | [Spaghetti Western](https://opengameart.org/content/spaghetti-western) | Spring Spring | CC0 |
+| 16 Spore | [Fantasy Choir 1](https://opengameart.org/content/fantasy-choir-3-orchestral-pieces) | César da Rocha | CC0 |
+| 17 Kelp | [Aquaria](https://opengameart.org/content/aquaria) | cynicmusic | CC0 |
+| 18 Pendulum | [Unexplored (short ver.)](https://opengameart.org/content/cc0-cinematic-music) | from OpenGameArt's CC0 cinematic collection | CC0 |
+| 19 Erosion | [Half Mystery](https://incompetech.com/music/royalty-free/music.html) | Kevin MacLeod (incompetech.com) | CC BY 4.0 |
+| 27 Burrow | [Chest of Adventure](https://opengameart.org/content/chest-of-adventure) | Eldritch Grim | CC0 |
+
+"Investigations" and "Half Mystery" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
