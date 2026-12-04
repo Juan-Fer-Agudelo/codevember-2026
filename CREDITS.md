@@ -284,6 +284,7 @@ The background music is free to use and sits in `public/codevember/music/`. Pixa
 | 05 Moss | [Orchestral Music](https://pixabay.com/users/apalonbeats-54803662/) | APALONBeats | Pixabay Content License |
 | 06 Orrery | [Crystal Cave (song18)](https://opengameart.org/content/crystal-cave-song18) | cynicmusic | CC0 |
 | 07 Hollow | [Inspirational Music](https://pixabay.com/music/search/cinematic%20inspirational/) | NastelBom | Pixabay Content License |
+| 08 Tesseract | [Cinematic Space Drone](https://pixabay.com/music/ambient-cinematic-space-drone-10623/) | Good_B_Music | Pixabay Content License |
 | 09 Membrane | [Angelic Sky (Healing Relaxation Music)](https://pixabay.com/music/search/angelic%20sky/) | harumachimusic | Pixabay Content License |
 | 10 Caustic | [Inspirational](https://pixabay.com/music/search/inspirational/) | kulakovka | Pixabay Content License |
 | 11 Rust | [Calm Currents](https://freemusicarchive.org/music/holiznacc0/public-domain-lofi) | HoliznaCC0 | CC0 |
