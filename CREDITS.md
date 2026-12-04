@@ -305,5 +305,8 @@ The background music is free to use and sits in `public/codevember/music/`. Pixa
 | 25 Veil | [Drill Beat](https://pixabay.com/music/search/drill%20beat/) | echoes_of_lumen | Pixabay Content License |
 | 26 Anamorph | [Free Sad Drill Beat](https://pixabay.com/music/search/dark%20drill%20beat/) | AEXBEATS | Pixabay Content License |
 | 27 Burrow | [Chest of Adventure](https://opengameart.org/content/chest-of-adventure) | Eldritch Grim | CC0 |
+| 28 Hive | [Meadow Thoughts](https://opengameart.org/content/meadow-thoughts) | Écrivain | CC0 |
+| 28 Hive | [Experimenting with Greek instrument samples](https://opengameart.org/content/experimenting-with-greek-instrument-samples) | Spring Spring | CC0 |
+| 29 Portal | [Life in corrupted binary](https://opengameart.org/content/life-corrupted-binary) | HaelDB | CC0 |
 
 "Investigations" and "Half Mystery" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
