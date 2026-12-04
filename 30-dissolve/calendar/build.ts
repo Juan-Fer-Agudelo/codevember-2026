@@ -6,6 +6,7 @@ import { TextGeometry } from "three/addons/geometries/TextGeometry.js";
 import { FontLoader } from "three/addons/loaders/FontLoader.js";
 import { days } from "../../shared/days";
 import TYPE from "../../shared/hub/spaces/codevember-type.json";
+import { POSTERS } from "../../shared/hub/posters";
 
 // The Codevember calendar as it stands in the hub's 3D view, rebuilt here as a thing of its own so it can come apart: a
 // tan plate in a rounded frame, thirty ceramic tiles over it in rows of eight (each with its date and word across the top
@@ -217,25 +218,21 @@ export async function buildCalendar(): Promise<Calendar> {
   const group = new THREE.Group();
 
   const list = days.slice(0, 30);
-  // In development every built day has a poster on disk even if not yet launched; a day without one shows frosted.
+  // Every day's poster, from where the hub keeps them (shared/hub/posters.ts), so all thirty tiles show their picture;
+  // a day whose poster is missing shows frosted.
   const posters = await Promise.all(
-    list.map(
-      (d) =>
-        new Promise<THREE.Texture | null>((resolve) => {
-          if (d.day >= 29) return resolve(null);
-          loader.load(
-            `/codevember/${String(d.day).padStart(2, "0")}-${d.word.toLowerCase()}.jpg`,
-            (t) => {
-              t.colorSpace = THREE.SRGBColorSpace;
-              t.anisotropy = 8;
-              textures.push(t);
-              resolve(t);
-            },
-            undefined,
-            () => resolve(null)
-          );
-        })
-    )
+    list.map(async (d) => {
+      const slug = `${String(d.day).padStart(2, "0")}-${d.word.toLowerCase()}`;
+      const t = await loader
+        .loadAsync(`${POSTERS}/${slug}.jpg`)
+        .catch(() => loader.loadAsync(`/posters/${slug}.jpg`))
+        .catch(() => null);
+      if (!t) return null;
+      t.colorSpace = THREE.SRGBColorSpace;
+      t.anisotropy = 8;
+      textures.push(t);
+      return t;
+    })
   );
 
   // The plate and its frame.
