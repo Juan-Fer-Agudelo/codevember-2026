@@ -19,9 +19,9 @@ Codevember stands on a lot of other people's work. Thank you to all of them.
 
 ## Fonts
 
-[Darker Grotesque](https://github.com/bettergui/DarkerGrotesque) and [Karla](https://github.com/googlefonts/karla), both under the SIL Open Font License 1.1. The license texts are in [`licenses/`](licenses).
+[Metropolis](https://github.com/fontsource/font-files/tree/main/fonts/other/metropolis), released into the public domain under [the Unlicense](licenses/UNLICENSE-Metropolis.txt), for both the display and the body type, served from `app/fonts/`.
 
-The calendar's 3D title is built from Darker Grotesque's own outlines, converted to three.js's typeface format (`shared/hub/spaces/codevember-type.json`), under the same license.
+The calendar's 3D title is built from Metropolis's own outlines, converted to three.js's typeface format (`shared/hub/spaces/codevember-type.json`), under the same terms.
 
 ## Scans
 
@@ -169,7 +169,7 @@ Echo's graphics cards, memory sticks, bubble and hall of mirrors are all made in
 
 | Asset | By | License |
 | --- | --- | --- |
-| "Infinite, 3D Head Scan" (`public/assets/22-echo/dust/head.glb`, `head-relief.jpg`), from the three.js examples; hidden inner parts removed and the displacement map scaled to 1024 px | Lee Perry-Smith, [Infinite-Realities](https://www.ir-ltd.net), based on a work at [triplegangers.com](https://www.triplegangers.com) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| The male head from [2 Human Head Basemeshes](https://opengameart.org/content/2-human-head-basemeshes) (`public/assets/22-echo/dust/head.glb`), triangulated, Loop-subdivided twice and placed round the origin; `head-relief.jpg` is flat grey | [OpenGameArt](https://opengameart.org) | CC0 |
 
 ## Magma
 
@@ -273,7 +273,7 @@ The rooms' shapes, the plants, pipes, puddles, portals and their edges are made 
 
 ## Music
 
-The background music is free to use and sits in `public/codevember/music/`. Pixabay tracks are under the [Pixabay Content License](https://pixabay.com/service/license-summary/); Kevin MacLeod's tracks are under Creative Commons Attribution 4.0 and are credited here as the license asks; the rest are CC0.
+The background music is free to use and sits in `public/codevember/music/`. Pixabay tracks are under the [Pixabay Content License](https://pixabay.com/service/license-summary/); the rest are CC0.
 
 | Day | Track | By | License |
 | --- | --- | --- | --- |
@@ -290,12 +290,12 @@ The background music is free to use and sits in `public/codevember/music/`. Pixa
 | 11 Rust | [Calm Currents](https://freemusicarchive.org/music/holiznacc0/public-domain-lofi) | [Free Music Archive](https://freemusicarchive.org) | CC0 |
 | 12 Feather | [Rise Again](https://pixabay.com/music/main-title-rise-again-no-copyright-music-165314/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
 | 13 Labyrinth | [Ancient Power Of Serpents](https://opengameart.org/content/cc0-cinematic-music) | [OpenGameArt](https://opengameart.org) | CC0 |
-| 14 Tension | [Investigations](https://incompetech.com/music/royalty-free/music.html) | Kevin MacLeod (incompetech.com) | CC BY 4.0 |
+| 14 Tension | [Unsolved Investigation](https://opengameart.org/content/unsolved-investigation) | [OpenGameArt](https://opengameart.org) | CC0 |
 | 15 Mirage | [Spaghetti Western](https://opengameart.org/content/spaghetti-western) | [OpenGameArt](https://opengameart.org) | CC0 |
 | 16 Spore | [Fantasy Choir 1](https://opengameart.org/content/fantasy-choir-3-orchestral-pieces) | [OpenGameArt](https://opengameart.org) | CC0 |
 | 17 Kelp | [Aquaria](https://opengameart.org/content/aquaria) | [OpenGameArt](https://opengameart.org) | CC0 |
 | 18 Pendulum | [Unexplored (short ver.)](https://opengameart.org/content/cc0-cinematic-music) | [OpenGameArt](https://opengameart.org) | CC0 |
-| 19 Erosion | [Half Mystery](https://incompetech.com/music/royalty-free/music.html) | Kevin MacLeod (incompetech.com) | CC BY 4.0 |
+| 19 Erosion | [Espionage](https://opengameart.org/content/espionage) | [OpenGameArt](https://opengameart.org) | CC0 |
 | 20 Cocoon | [Light Happy Fun Ukulele](https://pixabay.com/music/upbeat-light-happy-fun-ukulele-21915/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
 | 21 Bolt | [Melodic Type Beat (Trap Type Beat)](https://pixabay.com/users/apalonbeats-54803662/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
 | 22 Echo | [Documentary Sad](https://pixabay.com/music/solo-piano-documentary-sad-254541/) | [Pixabay](https://pixabay.com) | Pixabay Content License |
@@ -309,7 +309,6 @@ The background music is free to use and sits in `public/codevember/music/`. Pixa
 | 28 Hive | [Experimenting with Greek instrument samples](https://opengameart.org/content/experimenting-with-greek-instrument-samples) | [OpenGameArt](https://opengameart.org) | CC0 |
 | 29 Portal | [Life in corrupted binary](https://opengameart.org/content/life-corrupted-binary) | [OpenGameArt](https://opengameart.org) | CC0 |
 
-"Investigations" and "Half Mystery" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
 
 ## Sound effects
 

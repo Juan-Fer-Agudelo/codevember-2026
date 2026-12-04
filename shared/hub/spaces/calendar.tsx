@@ -190,7 +190,7 @@ function headerText(fonts: Fonts) {
     WEEKDAYS.forEach((name, column) => ctx.fillText(name.toUpperCase(), ((column * (TILE.w + GAP) + TILE.w / 2) / GRID.w) * W, H / 2));
   });
 }
-// The name over the month, cut from the site's own display face (Darker Grotesque, ExtraBold, only the letters it needs) as
+// The name over the month, cut from the site's own display face (Metropolis, ExtraBold, only the letters it needs) as
 // real type with depth, so it stays crisp at any distance and catches the light along its sides. Set as the page sets it,
 // 0.04 of its size tighter than the face's own spacing, and measured in its size: its depth, and as a flight, its size in
 // metres and the room it leaves for the badges.

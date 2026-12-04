@@ -1,11 +1,28 @@
 import type { Metadata } from "next";
-import { Darker_Grotesque, Karla } from "next/font/google";
+import localFont from "next/font/local";
 import { HubShell } from "@/shared/hub/HubShell";
 import "./globals.css";
 import "./hub.css";
 
-const display = Darker_Grotesque({ subsets: ["latin"], variable: "--font-display", display: "swap" });
-const body = Karla({ subsets: ["latin"], variable: "--font-body", display: "swap" });
+// Metropolis, released into the public domain (Unlicense), for both the display and the body type.
+const display = localFont({
+  src: [
+    { path: "./fonts/metropolis-latin-700-normal.woff2", weight: "700" },
+    { path: "./fonts/metropolis-latin-800-normal.woff2", weight: "800" },
+    { path: "./fonts/metropolis-latin-900-normal.woff2", weight: "900" }
+  ],
+  variable: "--font-display",
+  display: "swap"
+});
+const body = localFont({
+  src: [
+    { path: "./fonts/metropolis-latin-400-normal.woff2", weight: "400" },
+    { path: "./fonts/metropolis-latin-500-normal.woff2", weight: "500" },
+    { path: "./fonts/metropolis-latin-600-normal.woff2", weight: "600" }
+  ],
+  variable: "--font-body",
+  display: "swap"
+});
 
 export const metadata: Metadata = {
   title: "Codevember 2026",

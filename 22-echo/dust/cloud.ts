@@ -5,7 +5,7 @@ import type { QualityTier } from "../../shared/engine/types";
 
 /* eslint-disable @typescript-eslint/no-explicit-any -- TSL's node types do not model every operator. */
 
-// The sculpture: a head scan (Lee Perry-Smith, CC BY 3.0) sampled into points over its surface, and a wide drift of dust
+// The sculpture: a head (a CC0 base mesh, subdivided smooth) sampled into points over its surface, and a wide drift of dust
 // round it. Each point lives on the GPU: a compute pass each frame works out every ping's wavefront against it, snaps the
 // head's points onto the surface as a front passes, lets them loosen back into dust, and works out how each is drawn.
 

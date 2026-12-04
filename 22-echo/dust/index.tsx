@@ -254,7 +254,7 @@ const day: DayDefinition = {
     {
       title: "Points",
       points: [
-        "A head scan (Lee Perry-Smith, CC BY 3.0) sampled into 440k points by area, pushed out by its relief map, a third laid in scan rows; 60k more drift round it.",
+        "A head (a CC0 base mesh, subdivided smooth) sampled into 440k points by area, a third laid in scan rows; 60k more drift round it.",
         "One compute pass a frame moves every point and works out its colour and size; the draw is one call of camera-facing quads."
       ]
     },
