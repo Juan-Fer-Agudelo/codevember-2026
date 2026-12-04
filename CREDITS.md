@@ -273,11 +273,21 @@ The rooms' shapes, the plants, pipes, puddles, portals and their edges are made 
 
 ## Music
 
-The background music is free to use and sits in `public/codevember/music/`. Kevin MacLeod's tracks are under Creative Commons Attribution 4.0 and are credited here as the license asks; the rest are CC0.
+The background music is free to use and sits in `public/codevember/music/`. Pixabay tracks are under the [Pixabay Content License](https://pixabay.com/service/license-summary/); Kevin MacLeod's tracks are under Creative Commons Attribution 4.0 and are credited here as the license asks; the rest are CC0.
 
 | Day | Track | By | License |
 | --- | --- | --- | --- |
+| 01 Fold | [Discover (Emotional Piano and Orchestra)](https://pixabay.com/users/jeremusic70-25199461/) | Jeremusic70 | Pixabay Content License |
+| 02 Shatter | [Bollywood Punjabi Music - Bhangra Beat](https://pixabay.com/music/india-bollywood-punjabi-music-bhangra-beat-319889/) | Aar_Music | Pixabay Content License |
+| 03 Melt | [Moon Unit](https://freemusicarchive.org/music/holiznacc0/public-domain-lofi) | HoliznaCC0 | CC0 |
+| 04 Tangle | [Inspiring Cinematic Music](https://pixabay.com/music/search/inspiring%20cinematic/) | Tunetank | Pixabay Content License |
+| 05 Moss | [Orchestral Music](https://pixabay.com/users/apalonbeats-54803662/) | APALONBeats | Pixabay Content License |
 | 06 Orrery | [Crystal Cave (song18)](https://opengameart.org/content/crystal-cave-song18) | cynicmusic | CC0 |
+| 07 Hollow | [Inspirational Music](https://pixabay.com/music/search/cinematic%20inspirational/) | NastelBom | Pixabay Content License |
+| 09 Membrane | [Angelic Sky (Healing Relaxation Music)](https://pixabay.com/music/search/angelic%20sky/) | harumachimusic | Pixabay Content License |
+| 10 Caustic | [Inspirational](https://pixabay.com/music/search/inspirational/) | kulakovka | Pixabay Content License |
+| 11 Rust | [Calm Currents](https://freemusicarchive.org/music/holiznacc0/public-domain-lofi) | HoliznaCC0 | CC0 |
+| 12 Feather | [Rise Again](https://pixabay.com/music/main-title-rise-again-no-copyright-music-165314/) | Jeremusic70 | Pixabay Content License |
 | 13 Labyrinth | [Ancient Power Of Serpents](https://opengameart.org/content/cc0-cinematic-music) | from OpenGameArt's CC0 cinematic collection | CC0 |
 | 14 Tension | [Investigations](https://incompetech.com/music/royalty-free/music.html) | Kevin MacLeod (incompetech.com) | CC BY 4.0 |
 | 15 Mirage | [Spaghetti Western](https://opengameart.org/content/spaghetti-western) | Spring Spring | CC0 |
@@ -285,6 +295,14 @@ The background music is free to use and sits in `public/codevember/music/`. Kevi
 | 17 Kelp | [Aquaria](https://opengameart.org/content/aquaria) | cynicmusic | CC0 |
 | 18 Pendulum | [Unexplored (short ver.)](https://opengameart.org/content/cc0-cinematic-music) | from OpenGameArt's CC0 cinematic collection | CC0 |
 | 19 Erosion | [Half Mystery](https://incompetech.com/music/royalty-free/music.html) | Kevin MacLeod (incompetech.com) | CC BY 4.0 |
+| 20 Cocoon | [Light Happy Fun Ukulele](https://pixabay.com/music/upbeat-light-happy-fun-ukulele-21915/) | Musictown | Pixabay Content License |
+| 21 Bolt | [Melodic Type Beat (Trap Type Beat)](https://pixabay.com/users/apalonbeats-54803662/) | APALONBeats | Pixabay Content License |
+| 22 Echo | [Documentary Sad](https://pixabay.com/music/solo-piano-documentary-sad-254541/) | leberch | Pixabay Content License |
+| 23 Magma | [Ashtrays and Echoes](https://pixabay.com/music/search/trip%20hop/) | kaazoom | Pixabay Content License |
+| 24 Nest | [Good Morning Music](https://pixabay.com/music/search/good%20morning%20music/) | andriih | Pixabay Content License |
+| 25 Veil | [Sahara Sunset (Oriental Relax Ambiance)](https://pixabay.com/music/search/oud%20relaxing/) | djovan | Pixabay Content License |
+| 25 Veil | [Drill Beat](https://pixabay.com/music/search/drill%20beat/) | echoes_of_lumen | Pixabay Content License |
+| 26 Anamorph | [Free Sad Drill Beat](https://pixabay.com/music/search/dark%20drill%20beat/) | AEXBEATS | Pixabay Content License |
 | 27 Burrow | [Chest of Adventure](https://opengameart.org/content/chest-of-adventure) | Eldritch Grim | CC0 |
 
 "Investigations" and "Half Mystery" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/

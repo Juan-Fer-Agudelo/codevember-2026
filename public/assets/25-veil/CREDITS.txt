@@ -6,4 +6,4 @@ Used by the development-only takes (not the one that goes out): CC0 textures fro
 Low Tide Rocks, by Dimitrios Savva
 Coast Sand Rocks 02, by Rob Tuytel
 
-On juan-fer-agudelo.github.io only, not in the open-source repo: the background music, "Across the Silent Sands" (see music/CREDITS.txt), and a recorded sound effect (ElevenLabs), glass-tap.mp3, a tiny soft glassy tap played as you press to click or drag.
+The background music is "Sahara Sunset" by djovan and "Drill Beat" by echoes_of_lumen, both under the Pixabay Content License; see CREDITS.md. Not in the open-source repo: a recorded sound effect (ElevenLabs), glass-tap.mp3, a tiny soft glassy tap played as you press to click or drag.
