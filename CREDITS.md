@@ -310,3 +310,24 @@ The background music is free to use and sits in `public/codevember/music/`. Pixa
 | 29 Portal | [Life in corrupted binary](https://opengameart.org/content/life-corrupted-binary) | HaelDB | CC0 |
 
 "Investigations" and "Half Mystery" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
+
+## Sound effects
+
+All CC0, from [OpenGameArt](https://opengameart.org), shaped (trimmed, sped up, pitched, looped or mixed) to fit each day. No credit is required; here it is anyway.
+
+| Day | File | Made from | By |
+| --- | --- | --- | --- |
+| 13 Labyrinth | world-change.mp3 | [rumble fx](https://opengameart.org/content/rumble-fx) | cinameng |
+| 20 Cocoon | flutter.mp3 | [Large Wings Flap](https://opengameart.org/content/large-wings-flap) | AntumDeluge |
+| 20 Cocoon | scurry.mp3 | [20 Rustles of dry leaves](https://opengameart.org/content/20-rustles-dry-leaves) | qubodup |
+| 21 Bolt | touch-buzz.mp3 | [Electric Buzz](https://opengameart.org/content/electric-buzz) | themightyglider |
+| 23 Magma | bite.mp3 | [Apple Bite](https://opengameart.org/content/apple-bite) | AntumDeluge |
+| 24 Nest | chatter.mp3 | [Bones rattle](https://opengameart.org/content/bones-rattle) | congusbongus |
+| 25 Veil | glass-tap.mp3 | [Menu select tick](https://opengameart.org/content/menu-select-tick) | mikeask |
+| 26 Anamorph | chalk.mp3 | [drawing with chalk](https://opengameart.org/content/drawing-with-chalk) | sinny |
+| 26 Anamorph | eraser.mp3 | [Fabric Rustling](https://opengameart.org/content/fabric-rustling) | Iochi Glaucus |
+| 26 Anamorph | city-street.mp3 | [High traffic road sounds](https://opengameart.org/content/high-traffic-road-sounds) | IgnasD |
+| 26 Anamorph | city-busy.mp3 | [High traffic road sounds](https://opengameart.org/content/high-traffic-road-sounds) and [Crowd Shouting/Speaking Ambience](https://opengameart.org/content/crowd-shoutingspeaking-ambience) | IgnasD, StarNinjas |
+| 27 Burrow | dig.mp3 | [Shovel Sound](https://opengameart.org/content/shovel-sound) | themightyglider |
+| 29 Portal | sfx/cinematic-whoosh.mp3 | [Air whoosh](https://opengameart.org/content/air-whoosh) | pyranostudios |
+| 29 Portal | sfx/portal-hum.mp3 | [Generator (loop)](https://opengameart.org/content/generator-loop) | YCbCr |

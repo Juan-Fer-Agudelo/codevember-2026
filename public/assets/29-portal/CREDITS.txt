@@ -9,6 +9,6 @@ Sand 01, by Rob Tuytel (the courtyard's floor)
 Bark Brown 02 (the trees' bark), copied from the Tension day
 From ambientCG (https://ambientcg.com, CC0): Moss003 (the moss on the floors, ledges and wall feet), copied from the Moss day
 
-Sound effects in sfx/ (magical-portal.mp3, cinematic-whoosh.mp3, portal-hum.mp3): made by the site's owner with ElevenLabs sound effects.
+Sound effects in sfx/: cinematic-whoosh.mp3 from "Air whoosh" by pyranostudios, and portal-hum.mp3 from "Generator (loop)" by YCbCr pitched down; both OpenGameArt, CC0.
 Licensed to juan-fer-agudelo.github.io only. Never copied to the open-source repo (scripts/sync-repo.mjs leaves out all audio);
 there the day falls back to its synthesised sounds.

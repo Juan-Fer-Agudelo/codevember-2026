@@ -7,5 +7,5 @@ Bark: CC0 Poly Haven bark_brown_02 (shared from /codevember/tension/).
 wings-morpho.webp, wings-monarch.webp, wings-glasswing.webp, wings-paperkite.webp: the same photographs as wings.webp, one file per species at twice the resolution (four 2048 px tiles each), under the same licences and credits as above.
 wings-glasswing.webp is cut from a different photograph: Greta oto, specimen CAM008460 (dorsal), Cambridge butterfly wing collection, Montejo-Kovacevich, Jiggins, Warren and Wiltshire, CC BY 4.0. https://zenodo.org/records/2684906 (background removed, wings cut out, clear membrane marked).
 
-flutter.mp3 — butterfly wings flutter, generated with ElevenLabs sound effects (supplied by the site owner).
-scurry.mp3 — tiny insect legs scurrying, generated with ElevenLabs sound effects (supplied by the site owner).
+flutter.mp3 — butterfly wings flutter: "Large Wings Flap" by AntumDeluge (OpenGameArt, CC0), sped up and shortened.
+scurry.mp3 — tiny insect legs scurrying: a slice of "20 Rustles of dry leaves" by qubodup (OpenGameArt, CC0), sped up and brightened.

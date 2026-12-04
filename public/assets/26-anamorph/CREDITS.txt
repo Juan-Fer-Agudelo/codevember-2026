@@ -15,8 +15,8 @@ Cracked Concrete, by Dimitrios Savva
 Granular Concrete, by Dario Barresi and Michael Jenkins
 
 Audio, not CC0:
-city-street.mp3: New York City street ambience, supplied by the site owner (generated with ElevenLabs); audio is never copied to the open-source repo.
-city-busy.mp3: busy New York City street ambience, supplied by the site owner (generated with ElevenLabs).
+city-street.mp3: street ambience, from "High traffic road sounds" by IgnasD (OpenGameArt, CC0).
+city-busy.mp3: busy street ambience, "High traffic road sounds" by IgnasD mixed with "Crowd Shouting/Speaking Ambience" by StarNinjas (both OpenGameArt, CC0).
 ocean/coral_ground_02: Coral Ground 02, by Rob Tuytel (Poly Haven, CC0)
 ocean/aerial_beach_01: Aerial Beach 01, by Rob Tuytel (Poly Haven, CC0)
 Dark Rock 02 (lava/dark_rock_02), by Amal Kumar
@@ -25,5 +25,5 @@ subway/tarred_gravel: Tarred Gravel, by Dimitrios Savva (Poly Haven, CC0)
 crystal/rock_face_03: Rock Face 03, by Dario Barresi and Rico Cilliers (Poly Haven, CC0)
 canyon/cliff_side: Cliff Side, by James Ray Cock, Jenelle van Heerden and Dario Barresi (Poly Haven, CC0)
 canyon/aerial_grass_rock: Aerial Grass Rock, by Rob Tuytel (Poly Haven, CC0)
-chalk.mp3: chalk drawing on a slate, quickly (generated with ElevenLabs; supplied by the site owner)
-eraser.mp3: a felt blackboard eraser wiping (generated with ElevenLabs; supplied by the site owner)
+chalk.mp3: chalk drawing on a slate, quickly: "drawing with chalk" by sinny (OpenGameArt, CC0), looped
+eraser.mp3: a felt blackboard eraser wiping: a slice of "Fabric Rustling" by Iochi Glaucus (OpenGameArt, CC0), softened
