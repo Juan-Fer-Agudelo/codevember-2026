@@ -2,7 +2,7 @@
 
 <img src="../videos/23-magma.gif" alt="Magma" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/23-magma/)
+[Try it live](https://juancolorado-create.github.io/codevember/23-magma/)
 
 A microwave pocket on a paper plate on the kitchen counter, fresh out of the microwave behind it. Its filling is magma: take a bite and it pours out, glowing, crusting and scorching the plate as it spreads.
 

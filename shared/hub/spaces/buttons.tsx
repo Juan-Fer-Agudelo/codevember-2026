@@ -22,12 +22,12 @@ import { onSheet, PAGE_Z, sheetOf } from "./unfold";
 /* eslint-disable @typescript-eslint/no-explicit-any -- TSL's node types do not model every operator. */
 
 // The page's buttons as solid things, standing on it just above the cards' top right corner: the way between the page and the
-// calendar, a white pill, and to its left where else Adam is, a white disc each with the mark standing out of it. On the page they
+// calendar, a white pill, and to its left where else Juan Fernando is, a white disc each with the mark standing out of it. On the page they
 // lie flat in it, pressed to almost no depth; as the page becomes the calendar they stand out of it and turn with it, being
 // part of it. Pointed at, one grows a little on a spring, coming up off the page and glowing at its rim once it stands out of
 // it; pressed, it sinks.
 
-// Where Adam is: each a mark drawn on a 24 unit square, as an SVG path, and the colour its rim glows when pointed at.
+// Where Juan Fernando is: each a mark drawn on a 24 unit square, as an SVG path, and the colour its rim glows when pointed at.
 export const LINKS = [
   { name: "GitHub", href: REPO, glow: "#c9b6ff", d: "M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3" },
   { name: "X", href: X_URL, glow: "#ffffff", d: "M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" },
@@ -293,7 +293,7 @@ export function SolidButtons({ month, layout }: { month: THREE.Object3D; layout:
       press: () => requestView(hubState().view === "2d" ? "3d" : "2d")
     });
 
-    // Where else Adam is, left of it: X, Github, then LinkedIn beside it.
+    // Where else Juan Fernando is, left of it: X, Github, then LinkedIn beside it.
     const discGeometry = solid(disc(h / 2 - grows(depth)), depth);
     const discPlane = new THREE.PlaneGeometry(h, h);
     disposables.push(discGeometry, discPlane);

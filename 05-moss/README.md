@@ -2,7 +2,7 @@
 
 <img src="../videos/05-moss.gif" alt="Moss" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/05-moss/)
+[Try it live](https://juancolorado-create.github.io/codevember/05-moss/)
 
 A mossy ledge high on a cliff, in the rain. Lean in close to the moss, or pick up a rock and send it over the edge.
 

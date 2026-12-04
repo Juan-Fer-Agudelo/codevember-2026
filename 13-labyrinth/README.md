@@ -2,7 +2,7 @@
 
 <img src="../videos/13-labyrinth.gif" alt="Labyrinth" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/13-labyrinth/)
+[Try it live](https://juancolorado-create.github.io/codevember/13-labyrinth/)
 
 A hedge maze without end that never stops rebuilding itself.
 

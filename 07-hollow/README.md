@@ -2,7 +2,7 @@
 
 <img src="../videos/07-hollow.gif" alt="Hollow" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/07-hollow/)
+[Try it live](https://juancolorado-create.github.io/codevember/07-hollow/)
 
 A giant peach, afloat at sunrise and cut live. The stone hangs by wet strands, and you can pull it out. Waves ported from Ultra Water by Humpalumps.
 

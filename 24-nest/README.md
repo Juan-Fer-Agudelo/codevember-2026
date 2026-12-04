@@ -2,7 +2,7 @@
 
 <img src="../videos/24-nest.gif" alt="Nest" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/24-nest/)
+[Try it live](https://juancolorado-create.github.io/codevember/24-nest/)
 
 A cold nest on a snowy branch at dusk, and a smart thermostat screwed to the tree. Turn it up and watch the snow melt and the chicks thaw out. Leave it alone and it goes Away, turning itself back down.
 

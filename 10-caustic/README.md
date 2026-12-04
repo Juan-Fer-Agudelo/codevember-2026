@@ -2,7 +2,7 @@
 
 <img src="../videos/10-caustic.gif" alt="Caustic" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/10-caustic/)
+[Try it live](https://juancolorado-create.github.io/codevember/10-caustic/)
 
 Coloured glass on a table in low sun, its light bent and gathered into bright colours on the wood.
 

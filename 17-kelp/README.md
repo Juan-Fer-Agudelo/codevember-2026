@@ -2,7 +2,7 @@
 
 <img src="../videos/17-kelp.gif" alt="Kelp" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/17-kelp/)
+[Try it live](https://juancolorado-create.github.io/codevember/17-kelp/)
 
 A kelp forest under a moving surface: giant kelp to the top, sugar kelp on the rocks, sargassum adrift overhead, and fish from sardines to sharks. Sweep through it and the water moves.
 

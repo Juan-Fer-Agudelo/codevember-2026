@@ -2,7 +2,7 @@
 
 <img src="../videos/22-echo.gif" alt="Echo" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/22-echo/)
+[Try it live](https://juancolorado-create.github.io/codevember/22-echo/)
 
 The AI bubble in a hall of mirrors. Throw a GPU at it, and the pop echoes out through the reflections, one ring of copies after another.
 

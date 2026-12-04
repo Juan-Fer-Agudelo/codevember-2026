@@ -103,7 +103,7 @@ export function layoutPage(width: number, height: number, fonts: Fonts): PageLay
   let y = 20 + 8;
 
   // .cv-gallery-top: the two marks in a row, 12px at 1.5, spaced 0.08em.
-  const homeWidth = measure(ctx, markFont(fonts), "Adam Chernick", 0.96);
+  const homeWidth = measure(ctx, markFont(fonts), "Juan Fernando Agudelo Colorado", 0.96);
   const githubWidth = measure(ctx, markFont(fonts), "Github", 0.96) + 8 + 14;
   const home = { x: left, y, w: homeWidth, h: 18 };
   const github = { x: left + content - githubWidth, y, w: githubWidth, h: 18 };

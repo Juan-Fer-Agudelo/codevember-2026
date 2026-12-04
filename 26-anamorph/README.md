@@ -2,7 +2,7 @@
 
 <img src="../videos/26-anamorph.gif" alt="Anamorph" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/26-anamorph/)
+[Try it live](https://juancolorado-create.github.io/codevember/26-anamorph/)
 
 A chalk drawing of a swimming pool on a Brooklyn sidewalk. Walk round it, then tap it: the view sweeps through the one spot it was drawn for and, there, it becomes real.
 

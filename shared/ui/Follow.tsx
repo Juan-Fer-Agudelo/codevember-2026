@@ -7,7 +7,7 @@ import { sound } from "../engine/sound";
 import { track } from "../engine/track";
 import { LINKEDIN_URL, LinkedInIcon, X_URL, XIcon } from "./social";
 
-// A small toast offering to follow Adam, once a visit, when someone has properly played: when a day's own moment has come
+// A small toast offering to follow Juan Fernando, once a visit, when someone has properly played: when a day's own moment has come
 // (the day calls followPrompt.earn() there; trying three different settings counts on every day), but never before
 // 20 seconds of real play; and after 35 seconds of it anyway. It never takes the pointer from the scene or pauses
 // anything, and its links open in a new tab, so the day carries on behind them.
@@ -143,7 +143,7 @@ export function FollowCard({ dayNumber }: { dayNumber: number }) {
       {open ? (
         <motion.aside
           className="cv-follow"
-          aria-label="Follow Adam"
+          aria-label="Follow Juan Fernando"
           initial={{ opacity: 0, y: 44, scale: 0.92 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
           exit={{ opacity: 0, y: 16, scale: 0.97, transition: { duration: 0.25 } }}
@@ -151,13 +151,13 @@ export function FollowCard({ dayNumber }: { dayNumber: number }) {
         >
           <i className="cv-follow-shine" aria-hidden="true" />
           <p className="cv-follow-text">
-            <strong>Follow Adam for more</strong>
+            <strong>Follow Juan Fernando for more</strong>
             <span>A new 3D experience every day{left > 0 ? `, ${left} to go` : ""}.</span>
           </p>
-          <a className="cv-follow-link" href={X_URL} target="_blank" rel="noreferrer" aria-label="Follow Adam on X" onClick={() => track("follow-card-x")}>
+          <a className="cv-follow-link" href={X_URL} target="_blank" rel="noreferrer" aria-label="Follow Juan Fernando on X" onClick={() => track("follow-card-x")}>
             <XIcon size={15} />
           </a>
-          <a className="cv-follow-link" href={LINKEDIN_URL} target="_blank" rel="noreferrer" aria-label="Follow Adam on LinkedIn" onClick={() => track("follow-card-linkedin")}>
+          <a className="cv-follow-link" href={LINKEDIN_URL} target="_blank" rel="noreferrer" aria-label="Follow Juan Fernando on LinkedIn" onClick={() => track("follow-card-linkedin")}>
             <LinkedInIcon size={15} />
           </a>
           <button type="button" className="cv-follow-close" aria-label="Close" onClick={() => (track("follow-closed"), followPrompt.hide())}>

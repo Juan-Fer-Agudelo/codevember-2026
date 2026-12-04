@@ -114,7 +114,7 @@ export function buildPage(layout: PageLayout, fonts: Fonts, posters: Map<string,
 
   // The header rises in turn, 0.1 s apart after 0.05 s; then the cards, 0.028 s apart after 0.3 s. As the Gallery.
   if (marks) {
-    addText(markTexture("Adam Chernick", layout.home.w, fonts), layout.home, { intro: 0.05, rise: 14, base: 0.62, href: "/" });
+    addText(markTexture("Juan Fernando Agudelo Colorado", layout.home.w, fonts), layout.home, { intro: 0.05, rise: 14, base: 0.62, href: "/" });
     addText(markTexture("Github", layout.github.w, fonts, true), layout.github, { intro: 0.05, rise: 14, base: 0.62, href: REPO, external: true });
   }
   const { title } = layout;

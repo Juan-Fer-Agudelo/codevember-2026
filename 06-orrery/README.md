@@ -2,7 +2,7 @@
 
 <img src="../videos/06-orrery.gif" alt="Orrery" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/06-orrery/)
+[Try it live](https://juancolorado-create.github.io/codevember/06-orrery/)
 
 A working clockwork solar system in brass, set to today's date. Turn the crank to run the years, or pull the Sun and the machine comes apart.
 

@@ -1,5 +1,5 @@
 // The open-source repo for every day's code, and GitHub's mark to link to it with.
-export const REPO = "https://github.com/acher249/codevember-2026";
+export const REPO = "https://github.com/juancolorado-create/codevember-2026";
 
 export function GithubIcon({ size = 13 }: { size?: number }) {
   return (

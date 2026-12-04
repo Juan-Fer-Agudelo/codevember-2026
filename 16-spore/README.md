@@ -2,7 +2,7 @@
 
 <img src="../videos/16-spore.gif" alt="Spore" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/16-spore/)
+[Try it live](https://juancolorado-create.github.io/codevember/16-spore/)
 
 A forest floor at night. Spores drift down where you touch it, and where they land a bioluminescent bloom grows and spreads.
 

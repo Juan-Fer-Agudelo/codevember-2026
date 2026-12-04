@@ -2,7 +2,7 @@
 
 <img src="../videos/18-pendulum.gif" alt="Pendulum" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/18-pendulum/)
+[Try it live](https://juancolorado-create.github.io/codevember/18-pendulum/)
 
 A can of paint swinging on a rope over a canvas in a white daylit studio. Pull it back, let it go, and it draws.
 

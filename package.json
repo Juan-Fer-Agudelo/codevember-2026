@@ -2,6 +2,7 @@
   "name": "codevember-2026",
   "version": "0.1.0",
   "private": true,
+  "author": "Juan Fernando Agudelo Colorado",
   "license": "MIT",
   "scripts": {
     "dev": "next dev",

@@ -591,10 +591,10 @@ export function Hud({ day, hint, hintControls, prompt, notes, overview, Overlay,
         <a className="cv-pill cv-round" href={REPO} target="_blank" rel="noreferrer" aria-label="The code on GitHub" onClick={() => track("bar-github")}>
           <GithubIcon />
         </a>
-        <a className="cv-pill cv-round" href={X_URL} target="_blank" rel="noreferrer" aria-label="Adam on X" onClick={() => track("bar-x")}>
+        <a className="cv-pill cv-round" href={X_URL} target="_blank" rel="noreferrer" aria-label="Juan Fernando on X" onClick={() => track("bar-x")}>
           <XIcon />
         </a>
-        <a className="cv-pill cv-round" href={LINKEDIN_URL} target="_blank" rel="noreferrer" aria-label="Adam on LinkedIn" onClick={() => track("bar-linkedin")}>
+        <a className="cv-pill cv-round" href={LINKEDIN_URL} target="_blank" rel="noreferrer" aria-label="Juan Fernando on LinkedIn" onClick={() => track("bar-linkedin")}>
           <LinkedInIcon />
         </a>
         <ShareButton day={day} />

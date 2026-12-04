@@ -2,7 +2,7 @@
 
 <img src="../videos/14-tension.gif" alt="Tension" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/14-tension/)
+[Try it live](https://juancolorado-create.github.io/codevember/14-tension/)
 
 An orb web strung between twigs, beaded with dew, in four weathers. Pluck it and the spider comes running.
 

@@ -2,7 +2,7 @@
 
 <img src="../videos/19-erosion.gif" alt="Erosion" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/19-erosion/)
+[Try it live](https://juancolorado-create.github.io/codevember/19-erosion/)
 
 Erosion as the operator from mathematical morphology: voxel sculptures worn away by a brush, layer by layer, their finest parts first.
 

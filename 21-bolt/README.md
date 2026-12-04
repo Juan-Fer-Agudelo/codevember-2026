@@ -2,7 +2,7 @@
 
 <img src="../videos/21-bolt.gif" alt="Bolt" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/21-bolt/)
+[Try it live](https://juancolorado-create.github.io/codevember/21-bolt/)
 
 A plasma globe floating in a dark room it lights itself: filaments writhe from the electrode to the glass and gather to your fingertip.
 

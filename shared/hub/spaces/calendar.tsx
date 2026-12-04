@@ -27,7 +27,7 @@ import { FinaleSlot } from "./finale";
 
 // The month as an actual calendar: each day a thick ceramic tile floating over a dark plate. Become in place from the page,
 // the tiles stand where the page's cards are, under the page's title, now type; flown to from the page, November 2026 is
-// laid out in weeks, Sunday first, under the weekdays, with links to where Adam is on its top right. An open day's tile is a portal: through its window the day's world lies well back, and shifts against
+// laid out in weeks, Sunday first, under the weekdays, with links to where Juan Fernando is on its top right. An open day's tile is a portal: through its window the day's world lies well back, and shifts against
 // the frame as the eye moves round it; a day still to come is frosted, with its numeral glowing softly through. Pointed at, a tile rises out of the grid on a spring, tips toward the
 // pointer, catches a sweep of light, and sends a ripple out through its neighbours.
 
@@ -201,7 +201,7 @@ const SPACED = new FontLoader().parse({
 } as any);
 // Grown with a little overshoot, 0 to 1.
 const overshoot = (t: number) => (t <= 0 ? 0 : t >= 1 ? 1 : 1 + 2.2 * Math.pow(t - 1, 3) + 1.2 * Math.pow(t - 1, 2));
-// Where Adam is, as badges on the slab's top right: each a small ceramic tile like the days, with the mark standing out of it.
+// Where Juan Fernando is, as badges on the slab's top right: each a small ceramic tile like the days, with the mark standing out of it.
 const BADGE = { size: 0.62, depth: 0.16, mark: 0.36, gap: 0.16, rise: 0.3 };
 // Pointed at, a badge plays its whole move, however briefly it was pointed at: out, a full turn, and back only once it is
 // done and no longer pointed at. PLAY is how long the turn takes, in seconds.

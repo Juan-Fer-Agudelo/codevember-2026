@@ -2,7 +2,7 @@
 
 <img src="../videos/20-cocoon.gif" alt="Cocoon" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/20-cocoon/)
+[Try it live](https://juancolorado-create.github.io/codevember/20-cocoon/)
 
 A butterfly coming out of its chrysalis under a branch in Tension's garden: the case clears and splits, it climbs out, fills and dries its wings, flies up to walk the branch, and leaves; the next one's chrysalis grows.
 

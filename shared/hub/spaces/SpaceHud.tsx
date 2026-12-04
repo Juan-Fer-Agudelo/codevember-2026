@@ -14,7 +14,7 @@ import { SPACE } from "./list";
 // import { CARD_MOVES, chooseMove, PACES, useMoves } from "./transitions";
 import { useTransition } from "./transitions";
 
-// Over the hub: Adam's name home at the top left; the way between the page and the 3D calendar, with where else Adam is
+// Over the hub: Juan Fernando's name home at the top left; the way between the page and the 3D calendar, with where else Juan Fernando is
 // beside it, over the cards' top right corner (drawn solid in the scene, in place, and kept here out of sight); sound, in the
 // world, at the top right; a word on getting about; the tooltip over the day pointed at; and the month as
 // plain links for screen readers and keyboards, since what is on screen is drawn.
@@ -73,7 +73,7 @@ export function SpaceHud() {
       </div>
       {/* In place, the scene draws these as solid buttons on the page; here they stay, out of sight, for keyboards and screen readers. */}
       <div className={`cv-hub-actions ${view === "2d" ? "cv-hub-actions-page" : ""} ${follow ? "cv-hub-actions-solid" : ""}`} ref={setActionsElement}>
-        <nav className="cv-space-social" aria-label="Adam elsewhere">
+        <nav className="cv-space-social" aria-label="Juan Fernando elsewhere">
           <a className="cv-mark" href={X_URL} target="_blank" rel="noreferrer">
             X
             <XIcon size={13} />

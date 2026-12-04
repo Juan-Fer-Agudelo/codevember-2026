@@ -2,7 +2,7 @@
 
 <img src="../videos/15-mirage.gif" alt="Mirage" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/15-mirage/)
+[Try it live](https://juancolorado-create.github.io/codevember/15-mirage/)
 
 A little desert whose sand turns to water under your hand. Where the water lingers, grass and palms grow, until the desert is an oasis.
 

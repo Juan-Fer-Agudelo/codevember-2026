@@ -2,7 +2,7 @@
 
 <img src="../videos/04-tangle.gif" alt="Tangle" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/04-tangle/)
+[Try it live](https://juancolorado-create.github.io/codevember/04-tangle/)
 
 Lacquered cords knotted together in a beam of light. Pull any loose end and the whole tangle answers.
 

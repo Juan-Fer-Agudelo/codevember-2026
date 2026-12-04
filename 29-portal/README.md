@@ -2,7 +2,7 @@
 
 <img src="../videos/29-portal.gif" alt="Portal" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/29-portal/)
+[Try it live](https://juancolorado-create.github.io/codevember/29-portal/)
 
 Rooms to throw portals round. Call one up, a living blob of jelly that hangs in front of you as you look round, throw it at a wall, its twin at another, and walk through.
 

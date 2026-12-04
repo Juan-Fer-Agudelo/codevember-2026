@@ -404,7 +404,7 @@ export default function HubStage({ day, onStep }: { day: CodevemberDay | null; o
 
   useEffect(() => {
     if (!loaded) return;
-    document.title = loaded.day ? `${String(loaded.day.day).padStart(2, "0")} ${loaded.day.word} | Codevember` : "Codevember | Adam Chernick";
+    document.title = loaded.day ? `${String(loaded.day.day).padStart(2, "0")} ${loaded.day.word} | Codevember` : "Codevember | Juan Fernando Agudelo Colorado";
   }, [loaded]);
 
   const shown = loaded && loaded.day && day && loaded.day.day === day.day;

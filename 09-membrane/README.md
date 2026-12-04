@@ -2,7 +2,7 @@
 
 <img src="../videos/09-membrane.gif" alt="Membrane" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/09-membrane/)
+[Try it live](https://juancolorado-create.github.io/codevember/09-membrane/)
 
 A smooth clay skin over a sphere, a ring, a cube or a knot, and another skin under it, for ever. Swipe and it peels away in curls that float off.
 

@@ -183,7 +183,7 @@
   }
 }
 
-/* Across the top in both views, in the window's corners: Adam's name home on the left; on the right, sound in the world. */
+/* Across the top in both views, in the window's corners: Juan Fernando's name home on the left; on the right, sound in the world. */
 .cv-space-marks {
   position: absolute;
   top: max(20px, env(safe-area-inset-top));
@@ -195,7 +195,7 @@
   pointer-events: auto;
 }
 
-/* Where else Adam is, together, just left of the way between the views. */
+/* Where else Juan Fernando is, together, just left of the way between the views. */
 .cv-space-social {
   display: flex;
   align-items: center;

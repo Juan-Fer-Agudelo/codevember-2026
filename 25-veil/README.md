@@ -2,7 +2,7 @@
 
 <img src="../videos/25-veil.gif" alt="Veil" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/25-veil/)
+[Try it live](https://juancolorado-create.github.io/codevember/25-veil/)
 
 Three veiled statues, close, before a world gone to soft light, their cloth swaying slowly in a calm breeze. The figure is built from a depth map; pick its stone and the light behind it, or switch on Glitch and watch them mosh between materials.
 

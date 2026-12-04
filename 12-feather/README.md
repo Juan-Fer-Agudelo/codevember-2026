@@ -2,7 +2,7 @@
 
 <img src="../videos/12-feather.gif" alt="Feather" width="384">
 
-[Try it live](https://adamwebsite.com/codevember/12-feather/)
+[Try it live](https://juancolorado-create.github.io/codevember/12-feather/)
 
 A pair of bird's wings built from the bone out: a skinned skeleton you can pose, and every feather on the bone it grows from.
 
